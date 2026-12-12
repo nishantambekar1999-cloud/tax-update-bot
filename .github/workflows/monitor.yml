@@ -44,6 +44,6 @@ jobs:
           git config user.name "tax-monitor-bot"
           git config user.email "tax-monitor-bot@users.noreply.github.com"
           [ -f state.json ] || exit 0
-          git add state.json
+          git add state.json dashboard/items.json 2>/dev/null || git add state.json
           git diff --cached --quiet || git commit -m "Update monitor state"
           git pull --rebase origin main && git push

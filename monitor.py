@@ -104,8 +104,10 @@ def read_rss(src: dict) -> list[dict]:
         link = e.get("link") or ""
         title = html.unescape(BeautifulSoup(e.get("title", ""), "html.parser").get_text(" ").strip())
         summary = BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ").strip()
+        tp = e.get("published_parsed") or e.get("updated_parsed")
+        date = time.strftime("%Y-%m-%d", tp) if tp else ""
         items.append({"id": e.get("id") or link or title, "title": title or link,
-                      "link": link, "text": summary[:500]})
+                      "link": link, "text": summary[:500], "date": date})
     return items
 
 
@@ -197,6 +199,83 @@ def summarise(it: dict) -> str:
         if len(t) > 80 and not t.lower().startswith(("cookie", "we use cookies", "copyright")):
             return clip(t)
     return ""
+
+
+GENERIC = re.compile(r"^(click here|download( file)?|more|read more|view|original|case report|here|link|"
+                     r"\d+\.?|[\d.,]+\s*(kb|mb)|.*\([\d.,]+\s*(kb|mb)\))\W*$", re.I)
+
+
+def better_title(it: dict) -> str:
+    """Replace link text like 'Click here' or 'Original (300 KB)' with something readable."""
+    t = it["title"].strip()
+    if len(t) >= 12 and not GENERIC.match(t) and not re.search(r"\([\d.,]+\s*(kb|mb)\)", t, re.I):
+        return t
+    name = urlparse(it["link"]).path.rsplit("/", 1)[-1]
+    name = re.sub(r"\.(pdf|docx?|xlsx?|html?|aspx)$", "", name, flags=re.I)
+    name = re.sub(r"%20|[-_]+", " ", name)
+    name = re.sub(r"^\d{8}\s*", "", name).strip()
+    summ = it.get("summary", "")
+    if len(name) >= 12:
+        return name[:160]
+    return (summ[:120] + "...") if summ else (t or it["link"])
+
+
+# ---------------------------------------------------------------- dashboard feed
+DASH_FILE = ROOT / "dashboard" / "items.json"
+DASH_DAYS, DASH_CAP = 90, 1500
+
+
+def iso(ts: float) -> str:
+    return datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def dash_record(it: dict, src: dict, t: float) -> dict:
+    return {"id": hashlib.sha1(it["link"].encode()).hexdigest()[:16], "title": it["title"],
+            "summary": it.get("summary", ""), "link": it["link"], "country": src.get("country", ""),
+            "source": src["name"], "source_id": src["id"], "type": src.get("type", "authority"),
+            "tier": src.get("tier", 2), "urgent": bool(it.get("urgent")), "date": it.get("date", ""),
+            "first_seen": iso(t)}
+
+
+def write_dashboard(records: list[dict], t: float) -> None:
+    old = []
+    if DASH_FILE.exists():
+        old = json.loads(DASH_FILE.read_text(encoding="utf-8")).get("items", [])
+    seen = {r["id"] for r in records}
+    merged = records + [r for r in old if r["id"] not in seen]
+    cutoff = iso(t - DASH_DAYS * 86400)
+    merged = [r for r in merged if r["first_seen"] >= cutoff]
+    merged.sort(key=lambda r: (r.get("date") or r["first_seen"][:10], r["first_seen"]), reverse=True)
+    DASH_FILE.parent.mkdir(exist_ok=True)
+    DASH_FILE.write_text(json.dumps({"generated_at": iso(t), "items": merged[:DASH_CAP]},
+                                    ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 3) -> None:
+    """Fill the dashboard once with the latest few items per source."""
+    import snapshot  # local module; imports monitor itself
+    records = []
+    for kind, fn in (("rss", snapshot.rss_latest), ("page", snapshot.page_latest)):
+        for src in sources.get(kind, []) or []:
+            try:
+                items = fn(src)
+            except Exception:  # noqa: BLE001
+                continue
+            if src.get("filter") == "keywords":
+                items = [i for i in items if matches(i, kw.get("include", []))]
+            if src.get("require_any"):
+                items = [i for i in items if matches(i, src["require_any"])]
+            for it in items[:per_source]:
+                try:
+                    it["summary"] = summarise(it)
+                except Exception:  # noqa: BLE001
+                    it["summary"] = ""
+                it["title"] = better_title(it)
+                if it.get("date") and len(it["date"]) > 10:
+                    it["date"] = ""
+                records.append(dash_record(it, src, t))
+    write_dashboard(records, t)
+    print(f"[dashboard] seeded {len(records)} items")
 
 
 # ---------------------------------------------------------------- telegram
@@ -332,7 +411,7 @@ def main() -> int:
                 if src.get("require_any") and not matches(it, src["require_any"]):
                     continue
                 it.update(source=src["name"], country=src.get("country", ""),
-                          tier=src.get("tier", 2), urgent=False)
+                          tier=src.get("tier", 2), urgent=False, src=src)
                 it["urgent"] = it["tier"] == 1 and (src.get("filter") == "all" or matches(it, urgent_terms))
                 new_items.append(it)
             print(f"[ok] {sid}: {len(items)} items, {len(fresh)} new")
@@ -355,6 +434,11 @@ def main() -> int:
             it["summary"] = summarise(it)
         except Exception as exc:  # noqa: BLE001 - a summary is optional
             print(f"[summary-fail] {it['link']}: {exc}")
+    for it in final:
+        it["title"] = better_title(it)
+    write_dashboard([dash_record(it, it["src"], t) for it in final], t)
+    if not DASH_FILE.exists() or len(json.loads(DASH_FILE.read_text()).get("items", [])) < 20:
+        seed_dashboard(sources, kw, t)
     urgent = [i for i in final if i["urgent"]]
     rest = [i for i in final if not i["urgent"]]
     for it in urgent:

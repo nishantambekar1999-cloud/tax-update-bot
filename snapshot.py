@@ -19,7 +19,7 @@ def rss_latest(src):
         it = {"title": monitor.BeautifulSoup(e.get("title", ""), "html.parser").get_text(" ").strip(),
               "link": e.get("link", ""), "text": monitor.BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ").strip()[:500]}
         tp = e.get("published_parsed") or e.get("updated_parsed")
-        it["date"] = datetime.fromtimestamp(calendar.timegm(tp), timezone.utc).strftime("%d %b %Y") if tp else ""
+        it["date"] = datetime.fromtimestamp(calendar.timegm(tp), timezone.utc).strftime("%Y-%m-%d") if tp else ""
         out.append(it)
     return out
 

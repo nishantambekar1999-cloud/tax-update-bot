@@ -3,69 +3,67 @@
 #   page - a listing page; every NEW link on it is an item
 # filter: all = send every new item; keywords = only items matching keywords.yaml
 # require_any: item must also mention one of these words (used to keep global sources on APAC/ME)
+# type: authority | court | government | oecd | advisory (used by the dashboard)
 # tier: 1 = core (MY, SG, HK, KSA, UAE, India, OECD/Pillar Two) sent one by one; 2-3 = grouped
 
 rss:
-  - {id: hk-ird, name: "HK IRD What's New", url: "https://www.ird.gov.hk/eng/new/index.data.xml", country: HK, tier: 1, filter: all}
-  - {id: sg-taxboards, name: "SG Income Tax / GST Board decisions", url: "http://www.singaporelawwatch.sg/Results/rss/category/426/tax-boards", country: SG, tier: 1, filter: all}
-  - {id: oecd-site, name: "OECD tax releases", url: "https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricing%22)+when:7d&hl=en-SG&gl=SG&ceid=SG:en", country: OECD, tier: 1, filter: all}
-  - {id: zatca-site, name: "ZATCA official site", url: "https://news.google.com/rss/search?q=site:zatca.gov.sa+when:14d&hl=en&gl=SA&ceid=SA:en", country: SA, tier: 1, filter: all}
-  - {id: ato-site, name: "ATO official site", url: "https://news.google.com/rss/search?q=site:ato.gov.au+(ruling+OR+%22Taxpayer+Alert%22+OR+%22Decision+Impact%22+OR+%22Pillar+Two%22+OR+%22minimum+tax%22+OR+withholding+OR+%22transfer+pricing%22)+when:7d&hl=en-AU&gl=AU&ceid=AU:en", country: AU, tier: 2, filter: all}
-  - {id: big4-p2, name: "Big 4 Pillar Two alerts (APAC/ME)", url: "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, emirates, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, turkey, türkiye, israel, egypt, oecd]}
-  - {id: vatcalc, name: "VATCalc (indirect tax)", url: "https://www.vatcalc.com/feed/", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, emirates, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, gcc, asia]}
-  - {id: govhk-press, name: "HK Government press releases", url: "https://www.info.gov.hk/gia/rss/general_en.xml", country: HK, tier: 1, filter: keywords, require_any: [tax, ird, inland revenue, budget, stamp duty]}
+  - {id: hk-ird, type: authority, name: "HK IRD What's New", url: "https://www.ird.gov.hk/eng/new/index.data.xml", country: HK, tier: 1, filter: all}
+  - {id: sg-taxboards, type: court, name: "SG Income Tax / GST Board decisions", url: "http://www.singaporelawwatch.sg/Results/rss/category/426/tax-boards", country: SG, tier: 1, filter: all}
+  - {id: oecd-site, type: oecd, name: "OECD tax releases", require_any: [tax, minimum, beps, mli, pillar, transfer pricing, globe], url: "https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricing%22)+when:7d&hl=en-SG&gl=SG&ceid=SG:en", country: OECD, tier: 1, filter: all}
+  - {id: big4-p2, type: advisory, name: "Big 4 Pillar Two alerts (APAC/ME)", url: "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, emirates, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, turkey, türkiye, israel, egypt, oecd]}
+  - {id: vatcalc, type: advisory, name: "VATCalc (indirect tax)", url: "https://www.vatcalc.com/feed/", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, emirates, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, gcc, asia]}
+  - {id: govhk-press, type: government, name: "HK Government press releases", url: "https://www.info.gov.hk/gia/rss/general_en.xml", country: HK, tier: 1, filter: keywords, require_any: [tax, ird, inland revenue, budget, stamp duty]}
   # Court judgments (tax)
-  - {id: sg-slw-all, name: "Singapore court judgments (tax)", url: "https://www.singaporelawwatch.sg/Portals/0/RSS/SuperFeed.xml", country: SG, tier: 1, filter: keywords, require_any: [tax, gst, stamp duty, comptroller]}
+  - {id: sg-slw-all, type: court, name: "Singapore court judgments (tax)", url: "https://www.singaporelawwatch.sg/Portals/0/RSS/SuperFeed.xml", country: SG, tier: 1, filter: keywords, require_any: [tax, gst, stamp duty, comptroller]}
   # Official sites that block GitHub, read through Google's index of that site only
-  - {id: in-cbdt-site, name: "CBDT / Income Tax Dept official site", url: "https://news.google.com/rss/search?q=site:incometaxindia.gov.in+when:14d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: all}
-  - {id: in-courts-taxscan, name: "SC and HC tax judgments (Taxscan)", url: "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords, require_any: [non-resident, transfer pricing, dtaa, treaty, tds, withholding, section 195, royalty, technical services, permanent establishment, international, foreign, supreme court]}
-  - {id: in-courts-itatonline, name: "SC, HC and ITAT judgments (ITATonline)", url: "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords}
-  - {id: bh-nbr-site, name: "Bahrain NBR official site", url: "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en", country: BH, tier: 2, filter: all}
-  - {id: om-ota-site, name: "Oman Tax Authority official site", url: "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en", country: OM, tier: 2, filter: all}
-  - {id: brunei-mof, name: "Brunei MOF news", url: "https://www.mof.gov.bn/category/news/feed/", country: BN, tier: 3, filter: keywords}
+  - {id: in-courts-taxscan, type: court, name: "SC and HC tax judgments (Taxscan)", url: "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords, require_any: [non-resident, transfer pricing, dtaa, treaty, tds, withholding, section 195, royalty, technical services, permanent establishment, international, foreign, supreme court]}
+  - {id: in-courts-itatonline, type: court, name: "SC, HC and ITAT judgments (ITATonline)", url: "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords}
+  - {id: bh-nbr-site, type: authority, name: "Bahrain NBR official site", url: "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en", country: BH, tier: 2, filter: all}
+  - {id: om-ota-site, type: authority, name: "Oman Tax Authority official site", url: "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en", country: OM, tier: 2, filter: all}
+  - {id: brunei-mof, type: government, name: "Brunei MOF news", url: "https://www.mof.gov.bn/category/news/feed/", country: BN, tier: 3, filter: keywords}
 
 page:
   # Malaysia
-  - {id: my-rulings, name: "LHDN Public Rulings", url: "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/", country: MY, tier: 1, filter: all}
-  - {id: my-guidelines, name: "LHDN Guidelines", url: "https://www.hasil.gov.my/en/perundangan/garis-panduan/", country: MY, tier: 1, filter: all}
-  - {id: my-taxcase, name: "LHDN Tax Cases", url: "https://www.hasil.gov.my/en/perundangan/kes-cukai/", country: MY, tier: 1, filter: all}
-  - {id: my-wht, name: "LHDN Withholding Tax", url: "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/", country: MY, tier: 1, filter: all}
-  - {id: my-intl, name: "LHDN International (incl. GMT)", url: "https://www.hasil.gov.my/en/antarabangsa/", country: MY, tier: 1, filter: all}
-  - {id: my-mof-press, name: "MOF Malaysia press releases", url: "https://www.mof.gov.my/portal/en/news/press-release", country: MY, tier: 1, filter: keywords}
-  - {id: my-mysst, name: "RMCD MySST (SST)", url: "https://mysst.customs.gov.my/", country: MY, tier: 1, filter: all}
+  - {id: my-rulings, type: authority, name: "LHDN Public Rulings", url: "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/", country: MY, tier: 1, filter: all}
+  - {id: my-guidelines, type: authority, name: "LHDN Guidelines", url: "https://www.hasil.gov.my/en/perundangan/garis-panduan/", country: MY, tier: 1, filter: all}
+  - {id: my-taxcase, type: court, name: "LHDN Tax Cases", url: "https://www.hasil.gov.my/en/perundangan/kes-cukai/", country: MY, tier: 1, filter: all}
+  - {id: my-wht, type: authority, name: "LHDN Withholding Tax", url: "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/", country: MY, tier: 1, filter: all}
+  - {id: my-intl, type: authority, name: "LHDN International (incl. GMT)", url: "https://www.hasil.gov.my/en/antarabangsa/", country: MY, tier: 1, filter: all}
+  - {id: my-mof-press, type: government, name: "MOF Malaysia press releases", url: "https://www.mof.gov.my/portal/en/news/press-release", country: MY, tier: 1, filter: keywords}
+  - {id: my-mysst, type: authority, name: "RMCD MySST (SST)", url: "https://mysst.customs.gov.my/", country: MY, tier: 1, filter: all}
   # Singapore
-  - {id: sg-iras-news, name: "IRAS newsroom", url: "https://www.iras.gov.sg/news-events/newsroom", country: SG, tier: 1, filter: all}
-  - {id: sg-mof-news, name: "MOF Singapore newsroom", url: "https://www.mof.gov.sg/news-resources/newsroom", country: SG, tier: 1, filter: keywords}
+  - {id: sg-iras-news, type: authority, name: "IRAS newsroom", url: "https://www.iras.gov.sg/news-events/newsroom", country: SG, tier: 1, filter: all}
+  - {id: sg-mof-news, type: government, name: "MOF Singapore newsroom", url: "https://www.mof.gov.sg/news-resources/newsroom", country: SG, tier: 1, filter: keywords}
   # Hong Kong
-  - {id: hk-dipn, name: "HK IRD DIPNs", url: "https://www.ird.gov.hk/eng/ppr/dip.htm", country: HK, tier: 1, filter: all}
-  - {id: hk-arc, name: "HK IRD Advance Ruling Cases", url: "https://www.ird.gov.hk/eng/ppr/arc.htm", country: HK, tier: 1, filter: all}
-  - {id: hk-pillar2, name: "HK IRD Pillar Two", url: "https://www.ird.gov.hk/eng/tax/bus_beps.htm", country: HK, tier: 1, filter: all}
+  - {id: hk-dipn, type: authority, name: "HK IRD DIPNs", url: "https://www.ird.gov.hk/eng/ppr/dip.htm", country: HK, tier: 1, filter: all}
+  - {id: hk-arc, type: authority, name: "HK IRD Advance Ruling Cases", url: "https://www.ird.gov.hk/eng/ppr/arc.htm", country: HK, tier: 1, filter: all}
+  - {id: hk-pillar2, type: authority, name: "HK IRD Pillar Two", url: "https://www.ird.gov.hk/eng/tax/bus_beps.htm", country: HK, tier: 1, filter: all}
   # UAE
-  - {id: ae-mof-legis, name: "UAE MoF tax legislation", url: "https://mof.gov.ae/en/financial-legislation/", country: AE, tier: 1, filter: all}
-  - {id: ae-mof-ct, name: "UAE MoF Corporate Tax", url: "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/", country: AE, tier: 1, filter: all}
-  - {id: ae-mof-topup, name: "UAE MoF Top-up Tax", url: "https://mof.gov.ae/en/public-finance/tax/top-up-tax/", country: AE, tier: 1, filter: all}
-  - {id: ae-mof-news, name: "UAE MoF news", url: "https://mof.gov.ae/en/media-center/news/", country: AE, tier: 1, filter: keywords}
-  - {id: ae-fta-legis, name: "UAE FTA legislation and clarifications", url: "https://tax.gov.ae/en/legislation.aspx", country: AE, tier: 1, filter: all}
+  - {id: ae-mof-legis, type: government, name: "UAE MoF tax legislation", url: "https://mof.gov.ae/en/financial-legislation/", country: AE, tier: 1, filter: all}
+  - {id: ae-mof-ct, type: government, name: "UAE MoF Corporate Tax", url: "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/", country: AE, tier: 1, filter: all}
+  - {id: ae-mof-topup, type: government, name: "UAE MoF Top-up Tax", url: "https://mof.gov.ae/en/public-finance/tax/top-up-tax/", country: AE, tier: 1, filter: all}
+  - {id: ae-mof-news, type: government, name: "UAE MoF news", url: "https://mof.gov.ae/en/media-center/news/", country: AE, tier: 1, filter: keywords}
+  - {id: ae-fta-legis, type: authority, name: "UAE FTA legislation and clarifications", url: "https://tax.gov.ae/en/legislation.aspx", country: AE, tier: 1, filter: all}
   # India (official)
-  - {id: in-efiling-news, name: "Income Tax e-Filing latest news", url: "https://www.incometax.gov.in/iec/foportal/latest-news", country: IN, tier: 1, filter: all}
+  - {id: in-efiling-news, type: authority, name: "Income Tax e-Filing latest news", url: "https://www.incometax.gov.in/iec/foportal/latest-news", country: IN, tier: 1, filter: all}
   # India court judgments
-  - {id: in-livelaw-tax, name: "LiveLaw tax judgments (SC/HC)", url: "https://www.livelaw.in/tax-cases", country: IN, tier: 1, filter: all}
+  - {id: in-livelaw-tax, type: court, name: "LiveLaw tax judgments (SC/HC)", url: "https://www.livelaw.in/tax-cases", country: IN, tier: 1, filter: all}
   # Other courts
   # Other GCC
-  - {id: qa-gta-news, name: "Qatar GTA news", url: "https://gta.gov.qa/en/media-center/news", country: QA, tier: 2, filter: all}
-  - {id: qa-gta-gmt, name: "Qatar GTA Global Minimum Tax", url: "https://gta.gov.qa/en/global-minimum", country: QA, tier: 2, filter: all}
-  - {id: qa-gta-decisions, name: "Qatar GTA decisions", url: "https://gta.gov.qa/en/decisions", country: QA, tier: 2, filter: all}
-  - {id: qa-gta-circulars, name: "Qatar GTA circulars", url: "https://gta.gov.qa/en/circulars", country: QA, tier: 2, filter: all}
+  - {id: qa-gta-news, type: authority, name: "Qatar GTA news", url: "https://gta.gov.qa/en/media-center/news", country: QA, tier: 2, filter: all}
+  - {id: qa-gta-gmt, type: authority, name: "Qatar GTA Global Minimum Tax", url: "https://gta.gov.qa/en/global-minimum", country: QA, tier: 2, filter: all}
+  - {id: qa-gta-decisions, type: authority, name: "Qatar GTA decisions", url: "https://gta.gov.qa/en/decisions", country: QA, tier: 2, filter: all}
+  - {id: qa-gta-circulars, type: authority, name: "Qatar GTA circulars", url: "https://gta.gov.qa/en/circulars", country: QA, tier: 2, filter: all}
   # Other APAC (official)
-  - {id: id-djp-regs, name: "Indonesia DJP regulations", url: "https://www.pajak.go.id/en/regulations", country: ID, tier: 2, filter: all}
-  - {id: th-rd-news, name: "Thailand Revenue Dept news", url: "https://www.rd.go.th/english/63.html", country: TH, tier: 2, filter: all}
-  - {id: ph-cta, name: "Philippines Court of Tax Appeals", url: "https://cta.judiciary.gov.ph/recent-decisions.html", country: PH, tier: 2, filter: all}
-  - {id: cn-sta, name: "China STA news", url: "https://www.chinatax.gov.cn/eng/c101269/index.html", country: CN, tier: 2, filter: all}
-  - {id: jp-mof-tax, name: "Japan MOF tax policy", url: "https://www.mof.go.jp/english/policy/tax_policy/", country: JP, tier: 2, filter: all}
-  - {id: kr-moef-press, name: "Korea MOEF press releases", url: "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001", country: KR, tier: 2, filter: keywords}
-  - {id: au-treasury, name: "Australian Treasury consultations", url: "https://treasury.gov.au/consultation", country: AU, tier: 2, filter: keywords}
-  - {id: nz-taxtech, name: "NZ IR tax technical", url: "https://www.taxtechnical.ird.govt.nz/", country: NZ, tier: 2, filter: all}
-  - {id: pk-fbr, name: "Pakistan FBR", url: "https://www.fbr.gov.pk/", country: PK, tier: 3, filter: keywords}
-  - {id: kh-gdt, name: "Cambodia GDT news", url: "https://www.tax.gov.kh/en/news", country: KH, tier: 3, filter: all}
+  - {id: id-djp-regs, type: authority, name: "Indonesia DJP regulations", url: "https://www.pajak.go.id/en/regulations", country: ID, tier: 2, filter: all}
+  - {id: th-rd-news, type: authority, name: "Thailand Revenue Dept news", url: "https://www.rd.go.th/english/63.html", country: TH, tier: 2, filter: all}
+  - {id: ph-cta, type: court, name: "Philippines Court of Tax Appeals", url: "https://cta.judiciary.gov.ph/recent-decisions.html", country: PH, tier: 2, filter: all}
+  - {id: cn-sta, type: authority, name: "China STA news", url: "https://www.chinatax.gov.cn/eng/c101269/index.html", country: CN, tier: 2, filter: all}
+  - {id: jp-mof-tax, type: government, name: "Japan MOF tax policy", url: "https://www.mof.go.jp/english/policy/tax_policy/", country: JP, tier: 2, filter: all}
+  - {id: kr-moef-press, type: government, name: "Korea MOEF press releases", url: "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001", country: KR, tier: 2, filter: keywords}
+  - {id: au-treasury, type: government, name: "Australian Treasury consultations", url: "https://treasury.gov.au/consultation", country: AU, tier: 2, filter: keywords}
+  - {id: nz-taxtech, type: authority, name: "NZ IR tax technical", url: "https://www.taxtechnical.ird.govt.nz/", country: NZ, tier: 2, filter: all}
+  - {id: pk-fbr, type: authority, name: "Pakistan FBR", url: "https://www.fbr.gov.pk/", country: PK, tier: 3, filter: keywords}
+  - {id: kh-gdt, type: authority, name: "Cambodia GDT news", url: "https://www.tax.gov.kh/en/news", country: KH, tier: 3, filter: all}
   # Firm alerts kept only where they name an APAC/ME country
-  - {id: kpmg-tnf, name: "KPMG TaxNewsFlash", url: "https://kpmg.com/us/en/taxnewsflash.html", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, oecd, pillar two]}
+  - {id: kpmg-tnf, type: advisory, name: "KPMG TaxNewsFlash", url: "https://kpmg.com/us/en/taxnewsflash.html", country: GLOBAL, tier: 2, filter: keywords, require_any: [malaysia, singapore, hong kong, saudi, uae, qatar, bahrain, oman, kuwait, india, indonesia, vietnam, thailand, philippines, japan, korea, china, australia, new zealand, oecd, pillar two]}
