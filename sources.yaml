@@ -16,7 +16,12 @@ rss:
   - {id: govhk-press, name: "HK Government press releases", url: "https://www.info.gov.hk/gia/rss/general_en.xml", country: HK, tier: 1, filter: keywords, require_any: [tax, ird, inland revenue, budget, stamp duty]}
   # Court judgments (tax)
   - {id: sg-slw-all, name: "Singapore court judgments (tax)", url: "https://www.singaporelawwatch.sg/Portals/0/RSS/SuperFeed.xml", country: SG, tier: 1, filter: keywords, require_any: [tax, gst, stamp duty, comptroller]}
-  - {id: in-itatonline, name: "ITATonline (SC/HC/ITAT judgments)", url: "https://itatonline.org/feed/", country: IN, tier: 1, filter: keywords, require_any: [supreme court, high court, itat, sc , hc ]}
+  # Official sites that block GitHub, read through Google's index of that site only
+  - {id: in-cbdt-site, name: "CBDT / Income Tax Dept official site", url: "https://news.google.com/rss/search?q=site:incometaxindia.gov.in+when:14d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: all}
+  - {id: in-courts-taxscan, name: "SC and HC tax judgments (Taxscan)", url: "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords, require_any: [non-resident, transfer pricing, dtaa, treaty, tds, withholding, section 195, royalty, technical services, permanent establishment, international, foreign, supreme court]}
+  - {id: in-courts-itatonline, name: "SC, HC and ITAT judgments (ITATonline)", url: "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en", country: IN, tier: 1, filter: keywords}
+  - {id: bh-nbr-site, name: "Bahrain NBR official site", url: "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en", country: BH, tier: 2, filter: all}
+  - {id: om-ota-site, name: "Oman Tax Authority official site", url: "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en", country: OM, tier: 2, filter: all}
   - {id: brunei-mof, name: "Brunei MOF news", url: "https://www.mof.gov.bn/category/news/feed/", country: BN, tier: 3, filter: keywords}
 
 page:
@@ -31,12 +36,10 @@ page:
   # Singapore
   - {id: sg-iras-news, name: "IRAS newsroom", url: "https://www.iras.gov.sg/news-events/newsroom", country: SG, tier: 1, filter: all}
   - {id: sg-mof-news, name: "MOF Singapore newsroom", url: "https://www.mof.gov.sg/news-resources/newsroom", country: SG, tier: 1, filter: keywords}
-  - {id: sg-bills, name: "Singapore Bills (SSO)", url: "https://sso.agc.gov.sg/Bills-Supp", country: SG, tier: 1, filter: keywords}
   # Hong Kong
   - {id: hk-dipn, name: "HK IRD DIPNs", url: "https://www.ird.gov.hk/eng/ppr/dip.htm", country: HK, tier: 1, filter: all}
   - {id: hk-arc, name: "HK IRD Advance Ruling Cases", url: "https://www.ird.gov.hk/eng/ppr/arc.htm", country: HK, tier: 1, filter: all}
   - {id: hk-pillar2, name: "HK IRD Pillar Two", url: "https://www.ird.gov.hk/eng/tax/bus_beps.htm", country: HK, tier: 1, filter: all}
-  - {id: hk-bor, name: "HK Board of Review decisions", url: "https://www.info.gov.hk/bor/en/decisions/about-decisions.htm", country: HK, tier: 1, filter: all}
   # UAE
   - {id: ae-mof-legis, name: "UAE MoF tax legislation", url: "https://mof.gov.ae/en/financial-legislation/", country: AE, tier: 1, filter: all}
   - {id: ae-mof-ct, name: "UAE MoF Corporate Tax", url: "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/", country: AE, tier: 1, filter: all}
@@ -45,22 +48,14 @@ page:
   - {id: ae-fta-legis, name: "UAE FTA legislation and clarifications", url: "https://tax.gov.ae/en/legislation.aspx", country: AE, tier: 1, filter: all}
   # India (official)
   - {id: in-efiling-news, name: "Income Tax e-Filing latest news", url: "https://www.incometax.gov.in/iec/foportal/latest-news", country: IN, tier: 1, filter: all}
-  - {id: in-cbdt-notif, name: "CBDT notifications", url: "https://incometaxindia.gov.in/Pages/communications/notifications.aspx", country: IN, tier: 1, filter: all}
-  - {id: in-cbdt-circ, name: "CBDT circulars", url: "https://incometaxindia.gov.in/Pages/communications/circulars.aspx", country: IN, tier: 1, filter: all}
   # India court judgments
-  - {id: in-sc-judgments, name: "Supreme Court of India judgments", url: "https://www.sci.gov.in/judgements-judgement-date/", country: IN, tier: 1, filter: keywords}
   - {id: in-livelaw-tax, name: "LiveLaw tax judgments (SC/HC)", url: "https://www.livelaw.in/tax-cases", country: IN, tier: 1, filter: all}
-  - {id: in-taxscan-sc, name: "Taxscan Supreme Court", url: "https://www.taxscan.in/category/top-stories/supreme-court/", country: IN, tier: 1, filter: all}
-  - {id: in-taxscan-hc, name: "Taxscan High Courts", url: "https://www.taxscan.in/category/top-stories/high-court/", country: IN, tier: 1, filter: keywords, require_any: [international, non-resident, transfer pricing, dtaa, treaty, tds, withholding, section 195, royalty, fees for technical, permanent establishment, pe]}
   # Other courts
-  - {id: au-fca-tax, name: "Federal Court of Australia tax judgments", url: "https://www.fedcourt.gov.au/digital-law-library/judgments/latest", country: AU, tier: 2, filter: keywords}
   # Other GCC
   - {id: qa-gta-news, name: "Qatar GTA news", url: "https://gta.gov.qa/en/media-center/news", country: QA, tier: 2, filter: all}
   - {id: qa-gta-gmt, name: "Qatar GTA Global Minimum Tax", url: "https://gta.gov.qa/en/global-minimum", country: QA, tier: 2, filter: all}
   - {id: qa-gta-decisions, name: "Qatar GTA decisions", url: "https://gta.gov.qa/en/decisions", country: QA, tier: 2, filter: all}
   - {id: qa-gta-circulars, name: "Qatar GTA circulars", url: "https://gta.gov.qa/en/circulars", country: QA, tier: 2, filter: all}
-  - {id: bh-nbr, name: "Bahrain NBR", url: "https://www.nbr.gov.bh/", country: BH, tier: 2, filter: all}
-  - {id: om-ota, name: "Oman Tax Authority", url: "https://taxoman.gov.om/", country: OM, tier: 2, filter: all}
   # Other APAC (official)
   - {id: id-djp-regs, name: "Indonesia DJP regulations", url: "https://www.pajak.go.id/en/regulations", country: ID, tier: 2, filter: all}
   - {id: th-rd-news, name: "Thailand Revenue Dept news", url: "https://www.rd.go.th/english/63.html", country: TH, tier: 2, filter: all}

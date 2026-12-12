@@ -93,6 +93,8 @@ def fetch(url: str) -> requests.Response:
 
 # ---------------------------------------------------------------- sources
 def read_rss(src: dict) -> list[dict]:
+    if "news.google." in src["url"]:
+        time.sleep(3)          # Google rate-limits bursts of searches
     r = fetch(src["url"])
     feed = feedparser.parse(r.content)
     if feed.bozo and not feed.entries:
