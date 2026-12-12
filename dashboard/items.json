@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:39:41Z",
+ "generated_at": "2026-12-12T18:47:19Z",
  "items": [
   {
    "id": "78d5b82032160fe8",
@@ -742,6 +742,20 @@
    "urgent": false,
    "date": "2025-12-26",
    "first_seen": "2026-12-12T18:39:41Z"
+  },
+  {
+   "id": "f1e31c4165b205ec",
+   "title": "The Evaluation of the Effectiveness of Tax Expenditures ‑ A Novel Approach - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWhlcFh1RXpTeU5ndEtXS0hweHU5b3lOeTMzc0lNRDFwNXBYbkVZVUNmam1zTktYbTZiOFNjeFN1LURiNUE0NnZ4SjRUeDBGWWZ1dTJWUVMtVWx1UUJWNXliVzhmNGV6QVk4Rm44VnNaeTBNVm44Ul9ZRW1YdnRtWmtsTDdYQjRCY0tldVYtSDVCN09SVFYzM2xYajF4enJvQW5nVmc0RWFkbWltOGNmOHNmdW1wbDZCZk1IRWtITE4xMkkzNTR3cm1B?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-11-25",
+   "first_seen": "2026-12-12T18:47:19Z"
   }
  ]
 }
