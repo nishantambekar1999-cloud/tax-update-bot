@@ -1,0 +1,287 @@
+"""APAC & Middle East tax update monitor -> Telegram.
+
+Runs on a schedule (GitHub Actions, hourly). Each run:
+  1. reads every source in sources.yaml (RSS feeds and listing pages),
+  2. finds items not seen before (state.json),
+  3. filters by keywords.yaml where a source says filter: keywords,
+  4. drops near-duplicate headlines across sources,
+  5. sends Tier 1 urgent items as individual Telegram alerts and the rest
+     as one grouped message, with source links,
+  6. once a week, sends a health report of sources that are failing.
+
+Environment:
+  TELEGRAM_BOT_TOKEN  bot token from @BotFather (GitHub secret)
+  TELEGRAM_CHAT_ID    your chat id (GitHub secret)
+  DRY_RUN=1           print instead of sending
+  TEST_MESSAGE=1      send one test message and exit
+  FORCE_HEALTH=1      send the health report now
+"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import feedparser
+import requests
+import yaml
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent
+STATE_FILE = ROOT / "state.json"
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0 Safari/537.36 tax-update-monitor")
+TIMEOUT = 30
+MAX_NEW_PER_PAGE = 15          # more than this = page redesign, send one notice instead
+SEEN_CAP = 2000                # ids remembered per source
+TITLE_MEMORY_DAYS = 7
+TG_LIMIT = 3900
+
+DRY_RUN = os.getenv("DRY_RUN") == "1"
+
+
+# ---------------------------------------------------------------- helpers
+def now() -> float:
+    return time.time()
+
+
+def load_yaml(name: str) -> dict:
+    return yaml.safe_load((ROOT / name).read_text(encoding="utf-8")) or {}
+
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return {"seen": {}, "health": {}, "titles": {}, "last_health_report": 0}
+
+
+def save_state(state: dict) -> None:
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True),
+                          encoding="utf-8")
+
+
+def norm_title(t: str) -> str:
+    t = re.sub(r"\s+-\s+[^-]{2,60}$", "", t)          # drop " - Publisher" suffix (Google News)
+    t = re.sub(r"[^\w\s]", " ", t.lower())
+    return " ".join(w for w in t.split() if len(w) > 2)
+
+
+def title_key(t: str) -> str:
+    return hashlib.sha1(norm_title(t).encode()).hexdigest()[:16]
+
+
+def similar(a: str, b: str) -> bool:
+    sa, sb = set(norm_title(a).split()), set(norm_title(b).split())
+    if not sa or not sb:
+        return False
+    return len(sa & sb) / len(sa | sb) >= 0.75
+
+
+def fetch(url: str) -> requests.Response:
+    r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en"}, timeout=TIMEOUT)
+    r.raise_for_status()
+    return r
+
+
+# ---------------------------------------------------------------- sources
+def read_rss(src: dict) -> list[dict]:
+    r = fetch(src["url"])
+    feed = feedparser.parse(r.content)
+    if feed.bozo and not feed.entries:
+        raise ValueError(f"not a feed: {feed.bozo_exception}")
+    items = []
+    for e in feed.entries[:60]:
+        link = e.get("link") or ""
+        title = html.unescape(BeautifulSoup(e.get("title", ""), "html.parser").get_text(" ").strip())
+        summary = BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ").strip()
+        items.append({"id": e.get("id") or link or title, "title": title or link,
+                      "link": link, "text": summary[:500]})
+    return items
+
+
+NAV_WORDS = {"home", "contact", "contact us", "sitemap", "faq", "login", "search", "about us",
+             "privacy", "terms", "accessibility", "careers", "english", "عربي", "bahasa"}
+
+
+def read_page(src: dict) -> list[dict]:
+    r = fetch(src["url"])
+    soup = BeautifulSoup(r.content, "html.parser")
+    for tag in soup(["nav", "header", "footer", "script", "style", "noscript"]):
+        tag.decompose()
+    host = urlparse(src["url"]).netloc
+    items, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if href.startswith(("#", "mailto:", "javascript:", "tel:")):
+            continue
+        link = urljoin(src["url"], href).split("#")[0]
+        text = " ".join(a.get_text(" ").split())
+        is_doc = link.lower().endswith((".pdf", ".doc", ".docx", ".xlsx"))
+        if text.lower() in NAV_WORDS:
+            continue
+        if not is_doc and len(text) < 15:
+            continue
+        if not is_doc and urlparse(link).netloc not in (host, "") and src.get("same_host", True):
+            continue
+        if link in seen:
+            continue
+        seen.add(link)
+        items.append({"id": link, "title": text or link.rsplit("/", 1)[-1], "link": link, "text": ""})
+    if not items:
+        raise ValueError("no links found (page may need a browser, or blocked us)")
+    return items
+
+
+# ---------------------------------------------------------------- filtering
+def matches(item: dict, terms: list[str]) -> bool:
+    hay = f" {item['title']} {item['text']} ".lower()
+    return any(t.lower() in hay for t in terms)
+
+
+# ---------------------------------------------------------------- telegram
+def tg_send(text: str) -> None:
+    if DRY_RUN:
+        print("---- TELEGRAM ----\n" + text)
+        return
+    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                      data={"chat_id": chat, "text": text, "parse_mode": "HTML",
+                            "disable_web_page_preview": "true"}, timeout=TIMEOUT)
+    if r.status_code == 429:
+        time.sleep(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1)
+        return tg_send(text)
+    if not r.ok:
+        print(f"Telegram error {r.status_code}: {r.text[:300]}", file=sys.stderr)
+    time.sleep(1.1)   # stay under Telegram's per-chat rate limit
+
+
+def fmt_item(it: dict) -> str:
+    flag = "🔴 " if it["urgent"] else ""
+    head = f"{flag}<b>{html.escape(it['country'])}</b> · {html.escape(it['source'])}"
+    return f"{head}\n<a href=\"{html.escape(it['link'], quote=True)}\">{html.escape(it['title'][:300])}</a>"
+
+
+def send_batch(header: str, items: list[dict]) -> None:
+    chunk = header
+    for it in items:
+        block = "\n\n" + fmt_item(it)
+        if len(chunk) + len(block) > TG_LIMIT:
+            tg_send(chunk)
+            chunk = header + " (cont.)"
+        chunk += block
+    if chunk != header:
+        tg_send(chunk)
+
+
+# ---------------------------------------------------------------- main
+def main() -> int:
+    if os.getenv("TEST_MESSAGE") == "1":
+        tg_send("✅ Tax update bot is connected. Alerts will arrive here.")
+        return 0
+
+    sources = load_yaml("sources.yaml")
+    kw = load_yaml("keywords.yaml")
+    include, urgent_terms = kw.get("include", []), kw.get("urgent", [])
+    core = [c.lower() for c in kw.get("core_countries", [])]
+    state = load_state()
+    t = now()
+
+    # forget old titles
+    state["titles"] = {k: v for k, v in state.get("titles", {}).items()
+                       if t - v["ts"] < TITLE_MEMORY_DAYS * 86400}
+    recent_titles = [v["title"] for v in state["titles"].values()]
+
+    new_items: list[dict] = []
+    notices: list[str] = []
+    for kind, reader in (("rss", read_rss), ("page", read_page)):
+        for src in sources.get(kind, []) or []:
+            sid = src["id"]
+            h = state["health"].setdefault(sid, {"fails": 0, "last_ok": 0, "last_new": 0, "error": ""})
+            try:
+                items = reader(src)
+            except Exception as exc:  # noqa: BLE001 - keep going on any source failure
+                h["fails"] += 1
+                h["error"] = f"{type(exc).__name__}: {str(exc)[:160]}"
+                print(f"[fail] {sid}: {h['error']}")
+                continue
+            h.update(fails=0, last_ok=t, error="")
+            seen = state["seen"].get(sid)
+            first_run = seen is None
+            seen = set(seen or [])
+            fresh = [i for i in items if i["id"] not in seen]
+            state["seen"][sid] = (list(seen) + [i["id"] for i in fresh])[-SEEN_CAP:]
+            if first_run:
+                print(f"[seed] {sid}: {len(items)} items remembered, nothing sent")
+                continue
+            if fresh:
+                h["last_new"] = t
+            if kind == "page" and len(fresh) > MAX_NEW_PER_PAGE:
+                notices.append(f"⚠️ <b>{html.escape(src['name'])}</b> changed a lot "
+                               f"({len(fresh)} new links, maybe a redesign). "
+                               f"<a href=\"{html.escape(src['url'], quote=True)}\">Check the page</a>.")
+                continue
+            for it in fresh:
+                if src.get("filter", "all") == "keywords" and not matches(it, include):
+                    continue
+                it.update(source=src["name"], country=src.get("country", ""),
+                          tier=src.get("tier", 2), urgent=False)
+                it["urgent"] = it["tier"] == 1 and (src.get("filter") == "all" or matches(it, urgent_terms))
+                new_items.append(it)
+            print(f"[ok] {sid}: {len(items)} items, {len(fresh)} new")
+
+    # dedupe across sources and against the last 7 days
+    final: list[dict] = []
+    for it in new_items:
+        if any(similar(it["title"], x) for x in recent_titles + [f["title"] for f in final]):
+            continue
+        final.append(it)
+        state["titles"][title_key(it["title"])] = {"title": it["title"], "ts": t}
+
+    def rank(it: dict) -> tuple:
+        hay = (it["title"] + " " + it["country"]).lower()
+        return (not it["urgent"], it["tier"], not any(c in hay for c in core))
+
+    final.sort(key=rank)
+    urgent = [i for i in final if i["urgent"]]
+    rest = [i for i in final if not i["urgent"]]
+    for it in urgent:
+        tg_send(fmt_item(it))
+    if rest:
+        stamp = datetime.now(timezone.utc).strftime("%d %b %H:%M UTC")
+        send_batch(f"🗂 <b>Tax updates</b> · {len(rest)} items · {stamp}", rest)
+    for n in notices:
+        tg_send(n)
+
+    # weekly health report (Mondays, or when forced)
+    weekday = datetime.now(timezone.utc).weekday()
+    due = t - state.get("last_health_report", 0) > 6.5 * 86400 and weekday == 0
+    if due or os.getenv("FORCE_HEALTH") == "1":
+        bad = [(sid, h) for sid, h in sorted(state["health"].items()) if h["fails"] >= 3]
+        silent = [sid for sid, h in sorted(state["health"].items())
+                  if h["last_ok"] and h["last_new"] and t - h["last_new"] > 60 * 86400]
+        lines = ["🩺 <b>Weekly source health</b>"]
+        if bad:
+            lines.append(f"\nFailing ({len(bad)}):")
+            lines += [f"• {html.escape(sid)}: {html.escape(h['error'])}" for sid, h in bad]
+        if silent:
+            lines.append(f"\nNo new items in 60+ days: {html.escape(', '.join(silent))}")
+        ok = sum(1 for h in state["health"].values() if h["fails"] == 0)
+        lines.append(f"\nWorking: {ok} of {len(state['health'])} sources.")
+        tg_send("\n".join(lines))
+        state["last_health_report"] = t
+
+    save_state(state)
+    print(f"sent {len(urgent)} alerts, {len(rest)} grouped, {len(notices)} notices")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

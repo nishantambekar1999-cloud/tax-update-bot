@@ -1,0 +1,102 @@
+# An item passes the keyword filter if its title or summary contains ANY of these (case-insensitive).
+# "urgent" terms mark the alert with a red flag.
+include:
+  - withholding
+  - " wht"
+  - royalt
+  - technical fee
+  - transfer pricing
+  - " tp "
+  - tpdf
+  - advance pricing
+  - " apa"
+  - mutual agreement
+  - " mli"
+  - tax treaty
+  - double tax
+  - dtaa
+  - " dta"
+  - cdta
+  - pillar two
+  - pillar 2
+  - globe
+  - global minimum tax
+  - minimum tax
+  - top-up tax
+  - qdmtt
+  - dmtt
+  - " iir"
+  - utpr
+  - safe harbour
+  - safe harbor
+  - side-by-side
+  - administrative guidance
+  - inclusive framework
+  - corporate income tax
+  - corporate tax
+  - income tax
+  - finance act
+  - finance bill
+  - budget
+  - sst
+  - service tax
+  - sales tax
+  - " gst"
+  - " vat"
+  - e-invoic
+  - myinvois
+  - fatoora
+  - zakat
+  - " rhq"
+  - regional headquarters
+  - public ruling
+  - e-tax guide
+  - dipn
+  - public clarification
+  - cabinet decision
+  - ministerial decision
+  - tribunal
+  - high court
+  - supreme court
+  - court of appeal
+  - special commissioners
+  - board of review
+  - itat
+  - non-resident
+  - permanent establishment
+  - section 195
+  - tds
+  - cbdt
+  - oecd
+  - beps
+  - cbc
+  - country-by-country
+  - deadline
+  - extension
+  - penalty
+  - amnesty
+  - الضريبة
+  - الزكاة
+  - استقطاع
+urgent:
+  - pillar two
+  - top-up tax
+  - qdmtt
+  - dmtt
+  - administrative guidance
+  - withholding
+  - transfer pricing
+  - tax treaty
+  - dtaa
+  - " mli"
+  - deadline
+  - extension
+  - public ruling
+  - e-tax guide
+  - dipn
+  - public clarification
+  - cabinet decision
+  - zakat
+  - " rhq"
+# Countries you care most about; items naming them get priority in ordering.
+core_countries: [malaysia, singapore, hong kong, saudi, ksa, uae, emirates, india]
