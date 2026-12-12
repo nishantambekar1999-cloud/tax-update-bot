@@ -183,6 +183,9 @@ def send_batch(header: str, items: list[dict]) -> None:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    if not DRY_RUN and not (os.getenv("TELEGRAM_BOT_TOKEN") and os.getenv("TELEGRAM_CHAT_ID")):
+        print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets are not set yet; skipping this run.")
+        return 0
     if os.getenv("TEST_MESSAGE") == "1":
         tg_send("✅ Tax update bot is connected. Alerts will arrive here.")
         return 0
