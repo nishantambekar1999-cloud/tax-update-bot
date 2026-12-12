@@ -146,6 +146,57 @@ def matches(item: dict, terms: list[str]) -> bool:
     return any(t.lower() in hay for t in terms)
 
 
+# ---------------------------------------------------------------- summaries
+MAX_SUMMARIES = 30            # pages fetched per run for summaries
+
+
+def clip(text: str, limit: int = 320) -> str:
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("; "))
+    return (cut[:end + 1] if end > limit * 0.5 else cut.rsplit(" ", 1)[0] + " ...")
+
+
+def summarise(it: dict) -> str:
+    """Free, extractive summary taken from the source itself (no AI, nothing invented):
+    the feed's description, else the page's meta description or first real paragraph,
+    else the first lines of the PDF."""
+    title = it["title"].lower()
+    desc = " ".join(it.get("text", "").split())
+    if len(desc) > 60 and not desc.lower().startswith(title[:40]) and "news.google" not in it["link"]:
+        return clip(desc)
+    if "news.google." in it["link"]:
+        return ""
+    try:
+        r = fetch(it["link"])
+    except Exception:  # noqa: BLE001
+        return ""
+    ctype = (getattr(r, "headers", None) or {}).get("content-type", "").lower()
+    if "pdf" in ctype or it["link"].lower().endswith(".pdf"):
+        try:
+            from io import BytesIO
+            from pypdf import PdfReader
+            reader = PdfReader(BytesIO(r.content))
+            text = " ".join((pg.extract_text() or "") for pg in reader.pages[:2])
+            return clip(text, 300)
+        except Exception:  # noqa: BLE001
+            return ""
+    soup = BeautifulSoup(r.content, "html.parser")
+    for attr in ({"property": "og:description"}, {"name": "description"}):
+        m = soup.find("meta", attrs=attr)
+        if m and len((m.get("content") or "").strip()) > 60:
+            return clip(m["content"])
+    for tag in soup(["nav", "header", "footer", "script", "style"]):
+        tag.decompose()
+    for para in soup.find_all("p"):
+        t = " ".join(para.get_text(" ").split())
+        if len(t) > 80 and not t.lower().startswith(("cookie", "we use cookies", "copyright")):
+            return clip(t)
+    return ""
+
+
 # ---------------------------------------------------------------- telegram
 CHAT: dict = {"id": os.getenv("TELEGRAM_CHAT_ID", "")}
 
@@ -194,8 +245,12 @@ def tg_send(text: str) -> None:
 
 def fmt_item(it: dict) -> str:
     flag = "🔴 " if it["urgent"] else ""
-    head = f"{flag}<b>{html.escape(it['country'])}</b> · {html.escape(it['source'])}"
-    return f"{head}\n<a href=\"{html.escape(it['link'], quote=True)}\">{html.escape(it['title'][:300])}</a>"
+    lines = [f"{flag}{html.escape(it['country'])} · <i>{html.escape(it['source'])}</i>",
+             f"<b>{html.escape(it['title'][:200])}</b>"]
+    if it.get("summary"):
+        lines.append(html.escape(it["summary"]))
+    lines.append(f"<a href=\"{html.escape(it['link'], quote=True)}\">Open source</a>")
+    return "\n".join(lines)
 
 
 def send_batch(header: str, items: list[dict]) -> None:
@@ -272,6 +327,8 @@ def main() -> int:
             for it in fresh:
                 if src.get("filter", "all") == "keywords" and not matches(it, include):
                     continue
+                if src.get("require_any") and not matches(it, src["require_any"]):
+                    continue
                 it.update(source=src["name"], country=src.get("country", ""),
                           tier=src.get("tier", 2), urgent=False)
                 it["urgent"] = it["tier"] == 1 and (src.get("filter") == "all" or matches(it, urgent_terms))
@@ -291,13 +348,18 @@ def main() -> int:
         return (not it["urgent"], it["tier"], not any(c in hay for c in core))
 
     final.sort(key=rank)
+    for it in final[:MAX_SUMMARIES]:
+        try:
+            it["summary"] = summarise(it)
+        except Exception as exc:  # noqa: BLE001 - a summary is optional
+            print(f"[summary-fail] {it['link']}: {exc}")
     urgent = [i for i in final if i["urgent"]]
     rest = [i for i in final if not i["urgent"]]
     for it in urgent:
         tg_send(fmt_item(it))
     if rest:
         stamp = datetime.now(timezone.utc).strftime("%d %b %H:%M UTC")
-        send_batch(f"🗂 <b>Tax updates</b> · {len(rest)} items · {stamp}", rest)
+        send_batch(f"🗂 <b>Other tax updates</b> · {len(rest)} items · {stamp}", rest)
     for n in notices:
         tg_send(n)
 
