@@ -264,18 +264,47 @@ def dash_record(it: dict, src: dict, t: float) -> dict:
             "first_seen": iso(t)}
 
 
-def write_dashboard(records: list[dict], t: float) -> None:
-    old = []
+def source_health(state: dict, sources: dict, t: float) -> list[dict]:
+    """One row per configured source for the dashboard's source health panel."""
+    out = []
+    for kind in ("rss", "page"):
+        for src in sources.get(kind, []) or []:
+            h = state.get("health", {}).get(src["id"], {})
+            fails, last_ok = h.get("fails", 0), h.get("last_ok", 0)
+            if not last_ok and not fails:
+                status = "unknown"
+            elif fails >= 3:
+                status = "failing"
+            elif fails:
+                status = "warning"
+            else:
+                status = "ok"
+            out.append({"id": src["id"], "name": src["name"], "country": src.get("country", ""),
+                        "type": src.get("type", "authority"), "kind": kind, "url": src["url"],
+                        "via_google": "news.google." in src["url"], "status": status, "fails": fails,
+                        "error": h.get("error", ""), "last_ok": iso(last_ok) if last_ok else "",
+                        "last_new": iso(h["last_new"]) if h.get("last_new") else ""})
+    return out
+
+
+def write_dashboard(records: list[dict], t: float, health: list[dict] | None = None) -> None:
+    old, old_doc = [], {}
     if DASH_FILE.exists():
-        old = json.loads(DASH_FILE.read_text(encoding="utf-8")).get("items", [])
+        old_doc = json.loads(DASH_FILE.read_text(encoding="utf-8"))
+        old = old_doc.get("items", [])
     seen = {r["id"] for r in records}
     merged = records + [r for r in old if r["id"] not in seen]
     cutoff = iso(t - DASH_DAYS * 86400)
     merged = [r for r in merged if r["first_seen"] >= cutoff]
     merged.sort(key=lambda r: (r.get("date") or r["first_seen"][:10], r["first_seen"]), reverse=True)
     DASH_FILE.parent.mkdir(exist_ok=True)
-    DASH_FILE.write_text(json.dumps({"generated_at": iso(t), "items": merged[:DASH_CAP]},
-                                    ensure_ascii=False, indent=1), encoding="utf-8")
+    doc = {"generated_at": iso(t), "schema": 2, "items": merged[:DASH_CAP]}
+    sources = health if health is not None else old_doc.get("sources")
+    if sources:
+        doc["sources"] = sources
+        doc["sources_ok"] = sum(1 for x in sources if x["status"] == "ok")
+        doc["sources_total"] = len(sources)
+    DASH_FILE.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 4) -> None:
@@ -464,7 +493,7 @@ def main() -> int:
             print(f"[summary-fail] {it['link']}: {exc}")
     for it in final:
         it["title"] = better_title(it)
-    write_dashboard([dash_record(it, it["src"], t) for it in final], t)
+    write_dashboard([dash_record(it, it["src"], t) for it in final], t, source_health(state, sources, t))
     if not DASH_FILE.exists() or len(json.loads(DASH_FILE.read_text()).get("items", [])) < 20:
         seed_dashboard(sources, kw, t)
     urgent = [i for i in final if i["urgent"]]
