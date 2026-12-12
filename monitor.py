@@ -217,7 +217,11 @@ def better_title(it: dict) -> str:
     summ = it.get("summary", "")
     if len(name) >= 12:
         return (name.capitalize() if name.islower() else name)[:160]
-    return (summ[:120] + "...") if summ else (t or it["link"])
+    if summ:
+        return summ[:120] + "..."
+    if len(name) >= 4:
+        return f"{name.upper()} ({it.get('source', '')})".strip()
+    return t or it["link"]
 
 
 # ---------------------------------------------------------------- dashboard feed
@@ -295,8 +299,8 @@ def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 4) -> No
                     it["summary"] = ""
                 it["title"] = better_title(it)
                 rec = dash_record(it, src, t)
-                if rec["date"] and rec["date"] < iso(t - 365 * 86400)[:10]:
-                    continue          # old reference documents (forms, 2021 rules) are not news
+                if not rec["date"] or rec["date"] < iso(t - 365 * 86400)[:10]:
+                    continue          # undated or old reference documents (forms, 2021 rules) are not news
                 records.append(rec)
     write_dashboard(records, t)
     print(f"[dashboard] seeded {len(records)} items")
