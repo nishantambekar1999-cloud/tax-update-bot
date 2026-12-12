@@ -147,11 +147,32 @@ def matches(item: dict, terms: list[str]) -> bool:
 
 
 # ---------------------------------------------------------------- telegram
+CHAT: dict = {"id": os.getenv("TELEGRAM_CHAT_ID", "")}
+
+
+def find_chat_id(state: dict) -> str:
+    """Use TELEGRAM_CHAT_ID if set, else the id saved earlier, else ask Telegram
+    for the latest private chat that messaged the bot (the owner pressing Start)."""
+    if CHAT["id"]:
+        return CHAT["id"]
+    if state.get("chat_id"):
+        return state["chat_id"]
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=TIMEOUT)
+    r.raise_for_status()
+    for upd in reversed(r.json().get("result", [])):
+        msg = upd.get("message") or upd.get("my_chat_member") or {}
+        chat = msg.get("chat") or {}
+        if chat.get("type") == "private" and chat.get("id"):
+            return str(chat["id"])
+    return ""
+
+
 def tg_send(text: str) -> None:
     if DRY_RUN:
         print("---- TELEGRAM ----\n" + text)
         return
-    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], CHAT["id"]
     r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                       data={"chat_id": chat, "text": text, "parse_mode": "HTML",
                             "disable_web_page_preview": "true"}, timeout=TIMEOUT)
@@ -183,9 +204,18 @@ def send_batch(header: str, items: list[dict]) -> None:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
-    if not DRY_RUN and not (os.getenv("TELEGRAM_BOT_TOKEN") and os.getenv("TELEGRAM_CHAT_ID")):
-        print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets are not set yet; skipping this run.")
-        return 0
+    state = load_state()
+    if not DRY_RUN:
+        if not os.getenv("TELEGRAM_BOT_TOKEN"):
+            print("TELEGRAM_BOT_TOKEN secret is not set yet; skipping this run.")
+            return 0
+        CHAT["id"] = find_chat_id(state)
+        if not CHAT["id"]:
+            print("No chat found. Open your bot in Telegram, press Start, send 'hi', then wait for the next run.")
+            return 0
+        if state.get("chat_id") != CHAT["id"]:
+            state["chat_id"] = CHAT["id"]
+            save_state(state)
     if os.getenv("TEST_MESSAGE") == "1":
         tg_send("✅ Tax update bot is connected. Alerts will arrive here.")
         return 0
@@ -194,7 +224,7 @@ def main() -> int:
     kw = load_yaml("keywords.yaml")
     include, urgent_terms = kw.get("include", []), kw.get("urgent", [])
     core = [c.lower() for c in kw.get("core_countries", [])]
-    state = load_state()
+    first_ever = not state.get("seen")
     t = now()
 
     # forget old titles
@@ -281,6 +311,10 @@ def main() -> int:
         tg_send("\n".join(lines))
         state["last_health_report"] = t
 
+    if first_ever:
+        ok = sum(1 for h in state["health"].values() if h["fails"] == 0)
+        tg_send(f"✅ <b>Tax update bot is connected.</b>\nWatching {ok} of {len(state['health'])} sources "
+                f"every hour. Existing items were noted; new ones will arrive here from the next run.")
     save_state(state)
     print(f"sent {len(urgent)} alerts, {len(rest)} grouped, {len(notices)} notices")
     return 0

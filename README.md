@@ -12,21 +12,17 @@ OECD and Pillar Two pages and trackers, and keyword-filtered news searches for e
 - Every Monday you get a source-health message listing sources that have stopped working.
 - The first run only memorises what is already published. Alerts start from the second run.
 
-## One-time setup (10 minutes)
+## One-time setup (5 minutes)
 
 1. **Create the bot.** In Telegram, open **@BotFather**, send `/newbot`, pick a name and a username
    ending in `bot`. BotFather replies with a **token**. Keep it private; do not paste it into chats.
-2. **Start the bot.** Open your new bot, press **Start** and send it any message (for example `hi`).
-3. **Get your chat id.** In a browser, open
-   `https://api.telegram.org/bot<YOUR_TOKEN>/getUpdates` (put your token in place of `<YOUR_TOKEN>`).
-   Find `"chat":{"id":` and copy the number after it.
-4. **Add two secrets to the GitHub repo.** Repo → **Settings** → **Secrets and variables** → **Actions** →
-   **New repository secret**:
-   - `TELEGRAM_BOT_TOKEN` = the token from step 1
-   - `TELEGRAM_CHAT_ID` = the number from step 3
-5. **Test it.** Repo → **Actions** → **Tax update monitor** → **Run workflow**, set mode to `test`, run.
-   You should get "Tax update bot is connected" in Telegram.
-6. **Turn it on.** Run the workflow once more with mode `normal`. From then on it runs every hour by itself.
+2. **Start the bot.** Open your new bot, press **Start** and send it `hi`. The bot finds your chat from this.
+3. **Add one secret to this repo.** Repo → **Settings** → **Secrets and variables** → **Actions** →
+   **New repository secret**: name `TELEGRAM_BOT_TOKEN`, value = the token from step 1.
+
+That's all. Within the hour (runs are at :07 past each hour, UTC) you get
+"Tax update bot is connected" in Telegram. New items arrive from the run after that.
+To start sooner: Actions → Tax update monitor → Run workflow.
 
 ## Free extras worth adding directly (no bot needed)
 
