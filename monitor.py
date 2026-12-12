@@ -158,9 +158,17 @@ def find_chat_id(state: dict) -> str:
     if state.get("chat_id"):
         return state["chat_id"]
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=TIMEOUT)
+    base = f"https://api.telegram.org/bot{token}"
+    me = requests.get(f"{base}/getMe", timeout=TIMEOUT).json()
+    print(f"[diag] getMe ok={me.get('ok')} bot=@{(me.get('result') or {}).get('username')} "
+          f"err={me.get('description')}")
+    wh = requests.get(f"{base}/getWebhookInfo", timeout=TIMEOUT).json().get("result") or {}
+    print(f"[diag] webhook set={bool(wh.get('url'))} pending={wh.get('pending_update_count')}")
+    r = requests.get(f"{base}/getUpdates", timeout=TIMEOUT)
     r.raise_for_status()
-    for upd in reversed(r.json().get("result", [])):
+    res = r.json().get("result", [])
+    print(f"[diag] updates={len(res)} kinds={[sorted(k for k in u if k != 'update_id') for u in res][:10]}")
+    for upd in reversed(res):
         msg = upd.get("message") or upd.get("my_chat_member") or {}
         chat = msg.get("chat") or {}
         if chat.get("type") == "private" and chat.get("id"):
