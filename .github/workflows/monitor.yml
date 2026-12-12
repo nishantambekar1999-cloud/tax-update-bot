@@ -5,6 +5,7 @@ on:
     - cron: "7 * * * *"          # every hour at :07 (UTC)
   push:
     branches: [main]
+    paths-ignore: [snapshot.trigger, snapshot.md]
   workflow_dispatch:
     inputs:
       mode:
