@@ -216,7 +216,7 @@ def better_title(it: dict) -> str:
     name = re.sub(r"^\d{8}\s*", "", name).strip()
     summ = it.get("summary", "")
     if len(name) >= 12:
-        return name[:160]
+        return (name.capitalize() if name.islower() else name)[:160]
     return (summ[:120] + "...") if summ else (t or it["link"])
 
 
@@ -229,11 +229,34 @@ def iso(ts: float) -> str:
     return datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug",
+                                         "sep", "oct", "nov", "dec"], 1)}
+
+
+def guess_date(it: dict) -> str:
+    """Publication date as YYYY-MM-DD from the feed, the link (20261202-, /2026/12/) or the text."""
+    d = (it.get("date") or "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        return d
+    link = it.get("link", "")
+    m = re.search(r"(20[12]\d)(0[1-9]|1[0-2])([0-2]\d|3[01])(?!\d)", link)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    text = f"{d} {it.get('title', '')} {it.get('summary', '')}"
+    m = re.search(r"\b([0-3]?\d)(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?,?\s+(20[12]\d)\b", text, re.I)
+    if m:
+        return f"{m.group(3)}-{MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"/(20[12]\d)/(0[1-9]|1[0-2])/", link)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-01"
+    return ""
+
+
 def dash_record(it: dict, src: dict, t: float) -> dict:
     return {"id": hashlib.sha1(it["link"].encode()).hexdigest()[:16], "title": it["title"],
             "summary": it.get("summary", ""), "link": it["link"], "country": src.get("country", ""),
             "source": src["name"], "source_id": src["id"], "type": src.get("type", "authority"),
-            "tier": src.get("tier", 2), "urgent": bool(it.get("urgent")), "date": it.get("date", ""),
+            "tier": src.get("tier", 2), "urgent": bool(it.get("urgent")), "date": guess_date(it),
             "first_seen": iso(t)}
 
 
@@ -251,7 +274,7 @@ def write_dashboard(records: list[dict], t: float) -> None:
                                     ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 3) -> None:
+def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 4) -> None:
     """Fill the dashboard once with the latest few items per source."""
     import snapshot  # local module; imports monitor itself
     records = []
@@ -271,9 +294,10 @@ def seed_dashboard(sources: dict, kw: dict, t: float, per_source: int = 3) -> No
                 except Exception:  # noqa: BLE001
                     it["summary"] = ""
                 it["title"] = better_title(it)
-                if it.get("date") and len(it["date"]) > 10:
-                    it["date"] = ""
-                records.append(dash_record(it, src, t))
+                rec = dash_record(it, src, t)
+                if rec["date"] and rec["date"] < iso(t - 365 * 86400)[:10]:
+                    continue          # old reference documents (forms, 2021 rules) are not news
+                records.append(rec)
     write_dashboard(records, t)
     print(f"[dashboard] seeded {len(records)} items")
 
