@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:18:55Z",
+ "generated_at": "2026-12-13T15:06:37Z",
  "schema": 2,
  "items": [
   {
@@ -829,6 +829,20 @@
    "first_seen": "2026-12-12T18:47:19Z"
   },
   {
+   "id": "b54850b05de38b6e",
+   "title": "The design of presumptive tax regimes - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVBXZHFjeWRlbU93V3QzTzRKWnd0bC1Zcjd6ZE1yMGxfYTU2NmZ4S3NhUlhic21YSUJhNm1OVmtDOEZVa3pLaWM1SU9keHQ2a2NrQXJPTFkzdEh1dk02YjRWRVhfdFY2bGdncmpUbmhnTGloSDVtMkk4YnU1US1VN1pDOVdTNURlamFQZGk3Ylo4Rkd3Ymc?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-02",
+   "first_seen": "2026-12-13T15:06:37Z"
+  },
+  {
    "id": "029ce85dd731d753",
    "title": "BEPS Multilateral Instrument - OECD",
    "summary": "",
@@ -855,7 +869,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -866,9 +880,9 @@
    "kind": "rss",
    "url": "http://www.singaporelawwatch.sg/Results/rss/category/426/tax-boards",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.singaporelawwatch.sg/Results/rss/category/426/tax-boards",
    "last_ok": "2026-12-13T13:18:55Z",
    "last_new": ""
   },
@@ -883,8 +897,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
-   "last_new": "2026-12-13T13:18:55Z"
+   "last_ok": "2026-12-13T15:06:37Z",
+   "last_new": "2026-12-13T15:06:37Z"
   },
   {
    "id": "big4-p2",
@@ -897,7 +911,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": "2026-12-13T09:47:07Z"
   },
   {
@@ -911,7 +925,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": "2026-12-13T09:47:07Z"
   },
   {
@@ -925,8 +939,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
-   "last_new": "2026-12-13T13:18:55Z"
+   "last_ok": "2026-12-13T15:06:37Z",
+   "last_new": "2026-12-13T15:06:37Z"
   },
   {
    "id": "sg-slw-all",
@@ -939,7 +953,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -953,7 +967,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -967,7 +981,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -981,7 +995,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -995,7 +1009,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1009,7 +1023,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1023,7 +1037,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1037,7 +1051,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1051,7 +1065,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1065,7 +1079,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1079,7 +1093,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1093,7 +1107,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1107,7 +1121,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1121,7 +1135,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1135,7 +1149,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1149,7 +1163,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1163,7 +1177,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1177,7 +1191,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1191,7 +1205,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1205,7 +1219,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1219,7 +1233,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1233,8 +1247,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
-   "last_new": ""
+   "last_ok": "2026-12-13T15:06:37Z",
+   "last_new": "2026-12-13T15:06:37Z"
   },
   {
    "id": "ae-fta-legis",
@@ -1247,7 +1261,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1261,7 +1275,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1275,7 +1289,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1289,7 +1303,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -1303,7 +1317,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1317,7 +1331,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1331,7 +1345,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1345,7 +1359,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1359,7 +1373,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1373,7 +1387,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1387,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1401,7 +1415,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1412,9 +1426,9 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
    "last_ok": "2026-12-13T13:18:55Z",
    "last_new": ""
   },
@@ -1429,7 +1443,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1443,7 +1457,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1457,7 +1471,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1471,7 +1485,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   },
   {
@@ -1485,10 +1499,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T13:18:55Z",
+   "last_ok": "2026-12-13T15:06:37Z",
    "last_new": ""
   }
  ],
- "sources_ok": 46,
+ "sources_ok": 44,
  "sources_total": 46
 }
