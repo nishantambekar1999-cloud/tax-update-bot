@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-13T03:45:32Z",
+ "generated_at": "2026-12-13T06:00:32Z",
  "schema": 2,
  "items": [
+  {
+   "id": "67dd4fb5c8729ca9",
+   "title": "Public consultation on Budget launched",
+   "summary": "​The Hong Kong Special Administrative Region Government today (December 13) launched the public consultation for the 2027-28 Budget. The Financial Secretary, Mr Paul Chan, said, \"The Budget concerns the use of public resources.",
+   "link": "https://www.info.gov.hk/gia/general/202612/13/P2026121300336.htm",
+   "country": "HK",
+   "source": "HK Government press releases",
+   "source_id": "govhk-press",
+   "type": "government",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T06:00:32Z"
+  },
   {
    "id": "78d5b82032160fe8",
    "title": "Hong Kong's tax pacts with Jordan, Maldives and Rwanda come into force",
@@ -479,6 +493,20 @@
    "first_seen": "2026-12-12T18:39:41Z"
   },
   {
+   "id": "a0e5fb4c47f83909",
+   "title": "Global Forum on Transparency and Exchange of Information for Tax Purposes: Congo 2026 (Second Round, Phase 1) - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmxjanREUkFxZHZHYWpoMHByZGU2YmZNUFItemx4WnNNSW82OFF3LWZPcjBRSFNSaU4yTUVjRXBfTjhNZlg3WWxVYjk2TjNid0cyZTZzci1ZblFQVWtYYzFGQ0d3RmYycE5Lb3htVkk2TWRGcjgzVG4wckw3Q1QtNkhEcmJjOElpNUJFMjZOZjZxelJVcUZHYk92WW5lX1p6TjZzTmc5Snlwb0Zsam1MbkR3MFFhYVZxd2JDNzhOZlcyamNNbDVDczlGMVJza0Y4TERjQXZjdF8xMzFWODNxOHVTRVFnVWQyZGsyYW85ZWI?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2026-10-30",
+   "first_seen": "2026-12-13T06:00:32Z"
+  },
+  {
    "id": "baa9e010b5936ffa",
    "title": "Qatar Pillar Two Framework - Frequently Asked Questions \"FAQs\"",
    "summary": "Registration Frequently Asked Questions (“FAQs”) Version 1.0 I 28 October 2026 QATAR PILLAR TWO FRAMEWORK 1 | Registration FAQs I Version 1.0 I 28 October 2026 Disclaimer ................................................................................",
@@ -785,7 +813,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -799,7 +827,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -813,8 +841,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
-   "last_new": "2026-12-13T01:43:15Z"
+   "last_ok": "2026-12-13T06:00:32Z",
+   "last_new": "2026-12-13T06:00:32Z"
   },
   {
    "id": "big4-p2",
@@ -827,7 +855,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": "2026-12-13T01:43:15Z"
   },
   {
@@ -841,7 +869,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -855,8 +883,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
-   "last_new": "2026-12-13T03:45:32Z"
+   "last_ok": "2026-12-13T06:00:32Z",
+   "last_new": "2026-12-13T06:00:32Z"
   },
   {
    "id": "sg-slw-all",
@@ -869,7 +897,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -883,7 +911,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -897,7 +925,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -911,7 +939,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -925,7 +953,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -939,7 +967,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -953,7 +981,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -967,7 +995,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -981,7 +1009,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -995,7 +1023,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1009,7 +1037,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1023,7 +1051,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1037,7 +1065,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1051,7 +1079,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1065,7 +1093,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1079,7 +1107,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1093,7 +1121,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1107,7 +1135,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1121,7 +1149,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1135,7 +1163,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1149,7 +1177,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1163,7 +1191,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1177,7 +1205,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1191,7 +1219,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1205,7 +1233,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1219,7 +1247,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1233,7 +1261,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1247,7 +1275,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1261,7 +1289,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1275,7 +1303,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1289,7 +1317,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1303,7 +1331,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1317,7 +1345,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1331,7 +1359,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1345,7 +1373,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1359,7 +1387,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1373,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1387,7 +1415,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1401,7 +1429,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   },
   {
@@ -1415,7 +1443,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T03:45:32Z",
+   "last_ok": "2026-12-13T06:00:32Z",
    "last_new": ""
   }
  ],
