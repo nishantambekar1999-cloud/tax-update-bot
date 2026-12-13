@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:03:00Z",
+ "generated_at": "2026-12-13T01:43:15Z",
  "schema": 2,
  "items": [
   {
@@ -757,6 +757,20 @@
    "urgent": true,
    "date": "2024-11-25",
    "first_seen": "2026-12-12T18:47:19Z"
+  },
+  {
+   "id": "029ce85dd731d753",
+   "title": "BEPS Multilateral Instrument - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxZGRvSDdCZzdxX2Rtc2N3OWx0NDVUU0xGTFh3SzI2TE1YNGtZMk56MDBTa1ZEX19USjU4T2RySmR2MEdUZ0VjWEZzdXVlTFBqbmpfWWhRS09OVTBTb3JlWHhhRXNxZk1DemdudDVrellKdw?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-02",
+   "first_seen": "2026-12-13T01:43:15Z"
   }
  ],
  "sources": [
@@ -771,7 +785,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -785,7 +799,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -799,8 +813,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
-   "last_new": "2026-12-13T00:03:00Z"
+   "last_ok": "2026-12-13T01:43:15Z",
+   "last_new": "2026-12-13T01:43:15Z"
   },
   {
    "id": "big4-p2",
@@ -813,8 +827,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
-   "last_new": "2026-12-12T22:11:41Z"
+   "last_ok": "2026-12-13T01:43:15Z",
+   "last_new": "2026-12-13T01:43:15Z"
   },
   {
    "id": "vatcalc",
@@ -827,7 +841,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -841,8 +855,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
-   "last_new": ""
+   "last_ok": "2026-12-13T01:43:15Z",
+   "last_new": "2026-12-13T01:43:15Z"
   },
   {
    "id": "sg-slw-all",
@@ -855,7 +869,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -869,7 +883,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -883,7 +897,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -897,7 +911,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -911,7 +925,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -925,7 +939,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -939,7 +953,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -953,7 +967,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -967,7 +981,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -981,7 +995,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -995,7 +1009,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1006,9 +1020,9 @@
    "kind": "page",
    "url": "https://www.mof.gov.my/portal/en/news/press-release",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mof.gov.my', port=443): Max retries exceeded with url: /portal/en/news/press-release (Caused by ConnectTimeoutError(<HTTPSConnecti",
    "last_ok": "2026-12-13T00:03:00Z",
    "last_new": ""
   },
@@ -1023,7 +1037,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1037,7 +1051,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1051,7 +1065,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1065,7 +1079,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1079,7 +1093,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1093,7 +1107,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1107,7 +1121,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1121,7 +1135,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1135,7 +1149,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1149,7 +1163,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1163,7 +1177,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1177,7 +1191,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1191,7 +1205,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1205,7 +1219,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1219,7 +1233,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1233,7 +1247,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1247,7 +1261,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1261,7 +1275,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1275,7 +1289,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1289,7 +1303,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1303,7 +1317,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1317,7 +1331,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1329,7 +1343,7 @@
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
    "last_ok": "2026-12-12T22:11:41Z",
    "last_new": ""
@@ -1345,7 +1359,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1359,7 +1373,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1373,7 +1387,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1387,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   },
   {
@@ -1401,10 +1415,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T00:03:00Z",
+   "last_ok": "2026-12-13T01:43:15Z",
    "last_new": ""
   }
  ],
- "sources_ok": 45,
+ "sources_ok": 44,
  "sources_total": 46
 }
