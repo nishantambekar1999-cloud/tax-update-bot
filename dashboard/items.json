@@ -1,7 +1,63 @@
 {
- "generated_at": "2026-12-13T20:56:23Z",
+ "generated_at": "2026-12-13T22:04:45Z",
  "schema": 2,
  "items": [
+  {
+   "id": "256496bbc0997ec3",
+   "title": "C.S. Projects India (P.) Ltd. v. ITO (2026) 311 Taxman 649 (Mad.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkM1cjRrc1lpUTZZUlNsU3h3RkY4cmkzckIxdjNCbEJ0dWtsQzBQUVJtS1hHNjFOQm5zdDNSdWZkaS11UFNvWjQ1MFNlLWZlM1BZbV9qNTRtbWJybVNHNnpYRG1pN3dyYi1UaFUybWp1ZDJta1AwRzJ4eXFhbEpLekxuNlAwa0JBRWdUZXY2UU51dw?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T22:04:45Z"
+  },
+  {
+   "id": "ecab6220c4308266",
+   "title": "Rahee Infratech Ltd. v. UOI (2026) 311 Taxman 662 (Cal.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjVpS0NCc3RqUWFQUHg2SlN1YURJNjNvZWdQbUduZXJlVEwtZ183b0hIdjBJOWF1VmFLSmlha0FSTzBLX3dzNWY5TjVENUtnWkV6X0pyU2g3NU9vdlF2azlvUUtvcDB2WUNLc3pqQVNZNlFmY0lEU0hLUHBDcVpDUHJEWlh0TTZpb2Rr?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T22:04:45Z"
+  },
+  {
+   "id": "6e4c82e9cb144fc1",
+   "title": "B. Siva v. Dy. CIT (2026) 311 Taxman 474 (Mad.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNDZrb3YyZWx6U3ZfY0Y4ZGk2NmRqOTJPd2tQQTV4NWNoS05iS09yT0l2VF9zcV9RWXk1c2RkZmFyYWF1cVlfUElUUWttcUJHUFV0VVBjcGJybG1WX29UbkRVb3JRUDRjc2Q5eXA2M1R1VGtfNjNxdFZtSVRXUQ?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T22:04:45Z"
+  },
+  {
+   "id": "f7a0c09fb009cd9d",
+   "title": "V. Ganesamoorthi v. ITO (2026) 311 Taxman 580 (Mad.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFdkMlp1bVRmMDBybndid01jYXc1eHprZVhTYW9naDhoWlI3ZnJmQUZZdHo4dDBIUHYtQXZlUEVtQWFicHc5UERxLVhSMk9iV3ZXU0RxLWpIX3NUajQ4RlVHOHUyVkhrVkpCcjN2d3l0SFlsa3ROU3ZmZk9iTWtRZjNzU3d6UQ?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T22:04:45Z"
+  },
   {
    "id": "8fa7ee8be81713a9",
    "title": "Qatar University Honors the General Tax Authority In Recognition of Its Role in Supporting Students",
@@ -843,6 +899,20 @@
    "first_seen": "2026-12-12T18:47:19Z"
   },
   {
+   "id": "26f2fc7d2257d26d",
+   "title": "Dividend Tax Fraud - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jUzBwV3QtNlNtVDRTZC1JSjBfVGpDejM3RGNETy1mOTNZSV8wTDdIdFFsTkYxQi1BZThNMXQyWnBVbnAyNWt2bS1yNzYyNGFQODF2UDV0MzBOU2xVSG1NYlFacEdlZmNsWGFmWmRJNDFEUUZNNVhGUnlGTnQ?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-03",
+   "first_seen": "2026-12-13T22:04:45Z"
+  },
+  {
    "id": "83c1642bf0e00315",
    "title": "BEPS‑Projekt Erläuterung - OECD",
    "summary": "",
@@ -897,7 +967,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -911,7 +981,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -925,8 +995,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
-   "last_new": "2026-12-13T20:56:23Z"
+   "last_ok": "2026-12-13T22:04:45Z",
+   "last_new": "2026-12-13T22:04:45Z"
   },
   {
    "id": "big4-p2",
@@ -939,7 +1009,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T19:12:29Z"
   },
   {
@@ -953,7 +1023,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T09:47:07Z"
   },
   {
@@ -967,7 +1037,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T16:12:16Z"
   },
   {
@@ -981,7 +1051,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -995,7 +1065,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T18:04:44Z"
   },
   {
@@ -1009,8 +1079,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
-   "last_new": ""
+   "last_ok": "2026-12-13T22:04:45Z",
+   "last_new": "2026-12-13T22:04:45Z"
   },
   {
    "id": "bh-nbr-site",
@@ -1023,7 +1093,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1037,7 +1107,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1051,7 +1121,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1065,7 +1135,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1079,7 +1149,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1093,7 +1163,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1107,7 +1177,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1121,7 +1191,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1135,7 +1205,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1149,7 +1219,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1163,7 +1233,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1177,7 +1247,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1191,7 +1261,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1205,7 +1275,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1219,7 +1289,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1233,7 +1303,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1247,7 +1317,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1261,7 +1331,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1275,7 +1345,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -1289,7 +1359,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1303,7 +1373,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1317,7 +1387,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1331,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -1345,7 +1415,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1359,7 +1429,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1373,7 +1443,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1387,7 +1457,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1401,7 +1471,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1415,7 +1485,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1429,7 +1499,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1443,7 +1513,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1457,7 +1527,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1471,7 +1541,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1485,7 +1555,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1499,7 +1569,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1513,7 +1583,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   },
   {
@@ -1527,7 +1597,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T20:56:23Z",
+   "last_ok": "2026-12-13T22:04:45Z",
    "last_new": ""
   }
  ],
