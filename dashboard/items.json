@@ -1,7 +1,161 @@
 {
- "generated_at": "2026-12-14T05:49:41Z",
+ "generated_at": "2026-12-14T08:18:43Z",
  "schema": 2,
  "items": [
+  {
+   "id": "8afe1744382a5c4b",
+   "title": "Federal Tax Authority becomes the 55th member of the Global Forum",
+   "summary": "Federal Tax Authority becomes the 55th member of the Global Forum UAE joins the OECD Forum on Tax Administration UAE&rsquos Membership Officially Anno",
+   "link": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.becomes.the.55th.member.of.the.global.forum.aspx",
+   "country": "AE",
+   "source": "UAE FTA legislation and clarifications",
+   "source_id": "ae-fta-legis",
+   "type": "authority",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "c5d6f49d8516087c",
+   "title": "FTA Director-General: “Five AI-powered digital tax services were showcased and attracted significant interest from visitors”",
+   "summary": "Federal Tax Authority confirms successful participation in GITEX Global 2026 FTA Director-General &ldquoFive AI-powered digital tax services were show",
+   "link": "https://tax.gov.ae/en/media.centre/news/fta.directorgeneral.aspx",
+   "country": "AE",
+   "source": "UAE FTA legislation and clarifications",
+   "source_id": "ae-fta-legis",
+   "type": "authority",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "e1626f0514c17ad3",
+   "title": "CIT v. National Agricultural Co-Op. Marketing Federation of India Ltd. (2026) 311 Taxman 170 (Delhi)(HC) - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3F1dW9vdG9kTUNsU1J4YlB0VU5kNEo3cTF3c2VkOEM5X0ZOUGdlSV93VVlud2VhQ1NhamNTVHBYTEZkTkVvNGltd2MwTU90VWlQdXRuNElWdkNoekN0ZkxmN3N5V21Vd3NhTFdtdmRMT0ZDbzQ4cnpGd2I4ZlFBRnNpQnhaNl92a3hTMXFGQjlzOEl6ZENUeFRKMmxRbzdLR0ltRFZXZFlybmQySU5DQ1gzYU1hcUptSEtjVEt6MHpLSkVf?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "569344323c77a37d",
+   "title": "National Agricultural Coop. Mkt. v. CIT (2026) 311 Taxman 199 (Delhi)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcU4yTlE3ZDBsNlR5N3hjNTVjMUk5clRtT19hVzdXY2x1anhyNk8wRTdPNzFsVXRIYVhhSGhRMUw4N09MdG5oMG81UlZlZjE3bGVha1dfYnE4R2dfdkR0WW5CZm0yb3A5dC1qVWN4VFRiUVhPTTgzdC0yRldEMlI1dm1WMngyMTR4MnloZWNJR2dvZnJLNkFiNm1YOA?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "c4860fe8bbd46fe7",
+   "title": "Devendra Pareek (Through Legal Heir Parag Pareek) v. Asst. CIT (2026) 311 Taxman 187 (Raj)(HC) - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUU1U29ZOVZGbzBNVncwVkJTS09HbVJGeEJwcXUwS3ZQZGtnOVpxcmF6SmJuZVV5aE1qYm95c3NPTmJESG1iV29rOFRuYWdnS09TcndXcWxJbENZMll6QmNZcEhTZWVseTJmcV9RaENsYXlHSjJRMTl6WE4zcmFMT3I5RG1EVl9EUmpHdkY4dWI1MThNTk52U1RiUkZNSE53dDBoN1E4SWRqQ1VFaEJqekh5UVhGQQ?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "b6d33b9046d8e8fa",
+   "title": "Bothra Shipping Services (P.) Ltd. v. UOI (2026) 311 Taxman 165 (Cal.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1lGZXBHWlRnT3R0WkNTeUZvMWxGWlpwYUxHX2w2RVVOTmRMMDBlMG92a3FoNHg1Q0E1amhEWTFpcC1wQzlHZDlFeWRqX195b196S0Y4dWc4eUtVY3R1RVlrYUdTMHNPOERRYWc4SHpFZnZTc3FtRmxZNnBKY1ZvLUYzTnptODBmNlFaRFBkMU1qTjRBdkd2Uy1n?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "fc32046c4236f85a",
+   "title": "Karnataka Neeravari Nigama Ltd. v. Shakuntalabai (2026) 311 Taxman 281 (Karn.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlB5cnd0cFJWbVJnUk1hTjVvUkxocjBmUFNYaUtIQmRicDhhdDdmOXJUS0E0SnQ0bmVaNlpRLWp4UVBKbFdld2pncVRhR2QzNzZzTll3eXotMTFxVy1wN29qemlzREZZMU9ITmtTVjB2WmZhMU9GYmRrcy1zZ3ZuemtucE5fV1A2RWJJNTBLSG1kOUJvc3pnS0tTeWVsbFlOTWlsSmlyVlI?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "4391e14df834f12a",
+   "title": "PCIT v. Gujarat Gas Trading Company Ltd. (2026) 311 Taxman 606 (Guj)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkN0bWYxMnplQzVpS0lxeTZwUmwzNUJfakNhMTh3VWI0SldITmRZQTJPX1pxbWozTVdtRVVjZno3Qjh5Q0hsSmpMNUtOX2hjbkYxY01BbGtvZFFDd1U5d1JyLVFnbzNqV0h4Z1hIbktXcVhHeldjLXphd2lKbVhjT3lCSDB4UUFHSDdPdl9QRzBOY3BTdzIwWDhpMA?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "0dffd28038c2df50",
+   "title": "K. Devarajulu (HUF) v. Dy. CIT (2026) 311 Taxman 386 (Mad)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2tJMXBueU4tTzhJcV9MSE52eGlEOWJnVGd0LTdCandHVWVKTHhZMjFpbnU5dGxrNTd3NUg1NDJsTHNUaldtbjNRQ24wUFd5OV9kbEJFY3pIbXYtaWg1YXVqaG1pTkRUZkJ4Wl8tTGhLSzJ4YUJVQzAwV25OejIxTG5saGU3SklMRmc?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "8c53e0160c930496",
+   "title": "PCIT v. Taha Wires (P.) Ltd. (2026) 311 Taxman 296 (Guj.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXI1WkZGLUhHaW91VGxWa1doMFJvaVpMeGZENWtHSHlRa05qdG5mYlhIalBxazloU2NYTUloVkxBRlB0SjFnTFpiTjI5RXRKdVdZRlc5RUF1aDR5bExKaXd2ZmtxY1dSeUdES2R4dkVDYm4zdlhDcGg4Q25JZ3pNZC10cF9GbWIx?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
+  {
+   "id": "47c0f20545185013",
+   "title": "Dilip Patel v. PCIT (Central) (2026) 311 Taxman 250 (Guj.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUdiSXl1TWx2c1dvajRxcjRYWGx5ckVCUjlCbVc2aWZnRkEyb2o2cndrRW5lUVUwdGFOT0ZySV9OMm9BOEcyT19Oa0dqek9yVVo4b2FCVjU5dkNmSzBNTVdORDBXMGtZRV91ZzNLcXh1ZkMteUpLUEdFT1hTVVpNbkFZR2lTOFhOUnVpMw?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T08:18:43Z"
+  },
   {
    "id": "0c4d6735047569c8",
    "title": "Bhagyanagar India Ltd. v. PCIT (2026) 311 Taxman 412 (Telangana)(HC) – Digest of case laws - itatonline.org",
@@ -463,6 +617,20 @@
    "urgent": false,
    "date": "2026-12-09",
    "first_seen": "2026-12-12T18:39:41Z"
+  },
+  {
+   "id": "cd7a9f960e4108c4",
+   "title": "Tajikistan joins the Inclusive Framework on BEPS and the Global Forum on Transparency and Exchange of Information for Tax Purposes - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSnJOSWU5UUpvS1dVaFlXY1ZkNVBuMkJ4dVI4MlVmWDZtWmQ3ckdnNC1zUkRJekZFTFVEeXJCYnljVS1HREVTSDU1U3Qta2J6MWltOUxRY0Q4czBPZExXN0p4NDNUc2F6XzhqOFRLck5rajlMN29feUI4V09Ld2ZxRkxicWdmOVBQVU8xdE01ajR3dVdURjBnSFNtWFl5RXV3a2RCODZxdWd2T0p4eU01RTZPTVg2am9na0lDN2NNdGxFSHo5MllZWE5COFdDU3NKUU1ldXBqNEpIbFJsRFFtMHBleDFOX1o4TWVBeXdETjVWRUYzQTAyU2RETi1YbzlvRHVET3RZSUMyUkdsTG9mMF9wUy1yQ2F1WDFxNw?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2026-12-08",
+   "first_seen": "2026-12-14T08:18:43Z"
   },
   {
    "id": "af263cf2778a1c65",
@@ -1233,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1247,7 +1415,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1261,8 +1429,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
-   "last_new": "2026-12-14T05:49:41Z"
+   "last_ok": "2026-12-14T08:18:43Z",
+   "last_new": "2026-12-14T08:18:43Z"
   },
   {
    "id": "big4-p2",
@@ -1275,7 +1443,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": "2026-12-13T19:12:29Z"
   },
   {
@@ -1289,8 +1457,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
-   "last_new": "2026-12-13T09:47:07Z"
+   "last_ok": "2026-12-14T08:18:43Z",
+   "last_new": "2026-12-14T08:18:43Z"
   },
   {
    "id": "govhk-press",
@@ -1303,8 +1471,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
-   "last_new": "2026-12-14T05:49:41Z"
+   "last_ok": "2026-12-14T08:18:43Z",
+   "last_new": "2026-12-14T08:18:43Z"
   },
   {
    "id": "sg-slw-all",
@@ -1317,7 +1485,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1331,7 +1499,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": "2026-12-14T05:49:41Z"
   },
   {
@@ -1345,8 +1513,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
-   "last_new": "2026-12-14T05:49:41Z"
+   "last_ok": "2026-12-14T08:18:43Z",
+   "last_new": "2026-12-14T08:18:43Z"
   },
   {
    "id": "bh-nbr-site",
@@ -1359,7 +1527,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1373,7 +1541,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -1387,7 +1555,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1401,7 +1569,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1415,7 +1583,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1429,7 +1597,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1443,7 +1611,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1457,7 +1625,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1471,7 +1639,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1485,7 +1653,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1499,7 +1667,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1513,7 +1681,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1527,7 +1695,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1541,7 +1709,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1555,7 +1723,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1569,7 +1737,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1583,7 +1751,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1597,7 +1765,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1611,7 +1779,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -1625,8 +1793,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
-   "last_new": ""
+   "last_ok": "2026-12-14T08:18:43Z",
+   "last_new": "2026-12-14T08:18:43Z"
   },
   {
    "id": "in-efiling-news",
@@ -1639,7 +1807,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1653,7 +1821,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1667,7 +1835,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -1681,7 +1849,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1695,7 +1863,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1709,7 +1877,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1723,7 +1891,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1737,7 +1905,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1751,7 +1919,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1765,7 +1933,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1779,7 +1947,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1793,7 +1961,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1807,7 +1975,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1821,7 +1989,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1835,7 +2003,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1849,7 +2017,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   },
   {
@@ -1863,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-14T05:49:41Z",
+   "last_ok": "2026-12-14T08:18:43Z",
    "last_new": ""
   }
  ],
