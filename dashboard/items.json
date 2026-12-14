@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-13T23:08:42Z",
+ "generated_at": "2026-12-14T01:36:47Z",
  "schema": 2,
  "items": [
+  {
+   "id": "08c17e7c863423a6",
+   "title": "Income-Tax Act – Page 1845 – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CUXRLaVRpMFN5N2xjNk9aZEdVV1U3WkFWV3ktWTNKWDc2N0s5OGZaU19RYTh4SzF1Nm1hQUtGWVhVNzBmWTNSVHhpVWMzbnNTWVpPSTJwSzd2TU5Sa3BaOFA3RHFLQWF5ek45NUJqX0htZw?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T01:36:47Z"
+  },
+  {
+   "id": "1e2579525933b187",
+   "title": "Darsh Digital Network (P.) Ltd. v. State of Bihar (2026) 311 Taxman 183 (Patna)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1NVbUNrUjRLUTd0V0hKYzlkVnNSNDMyMEdHNVdzc2ZIdGhqRTlCU19ub2R5TWhLSGM5UndBUFhpRTllM2g5X3pFLTBjX1FBeHVkYlV6X3VhNnIxYWZ5YWhfdmsxcVdGMWJHdy1wQ1hQNi13TUtzdDlIYWsyOUVwNjJIVWNqX3JuZDZ6WHVSbzFQeC1YOUkwOGtoYk8zRzV1cGxxMDRB?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T01:36:47Z"
+  },
+  {
+   "id": "2c3c9cf93cd8e841",
+   "title": "Naveenchandra Prahladbhai Patel v. ITO (2026) 311 Taxman 391 (Guj.)(HC) – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXNkSzVmNS1fbUFoWkM4elFoX1FyUjZhWS0yRHh4aTVyUXg4YTZjN0Q0QW80ajVXZnNLUzZwS0hqV1JtMWVxWWxFcUZpcU5ZOFlqQ19SNUV0SGdZc3MwdDhHRFJKSkpBMjJWY1plaGZMWkF2WHk4eXZSdU5IcXpNRVBsSjJWZGdjLTd3UHU0RDVEQ05wQVBtQjF4SQ?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-13",
+   "first_seen": "2026-12-14T01:36:47Z"
+  },
   {
    "id": "75532cdf5c0c547d",
    "title": "Vrindavan Pathak v. UOI (2026) 311 Taxman 147 (All)(HC) – Digest of case laws - itatonline.org",
@@ -981,7 +1023,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -995,7 +1037,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1009,8 +1051,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
-   "last_new": "2026-12-13T22:04:45Z"
+   "last_ok": "2026-12-14T01:36:47Z",
+   "last_new": "2026-12-14T01:36:47Z"
   },
   {
    "id": "big4-p2",
@@ -1023,7 +1065,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T19:12:29Z"
   },
   {
@@ -1037,7 +1079,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T09:47:07Z"
   },
   {
@@ -1051,7 +1093,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T16:12:16Z"
   },
   {
@@ -1065,7 +1107,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1079,7 +1121,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T18:04:44Z"
   },
   {
@@ -1093,8 +1135,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
-   "last_new": "2026-12-13T23:08:42Z"
+   "last_ok": "2026-12-14T01:36:47Z",
+   "last_new": "2026-12-14T01:36:47Z"
   },
   {
    "id": "bh-nbr-site",
@@ -1107,7 +1149,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1121,7 +1163,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1135,7 +1177,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1149,7 +1191,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1163,7 +1205,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1177,7 +1219,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1191,7 +1233,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1205,7 +1247,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1219,7 +1261,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1233,7 +1275,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1247,7 +1289,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1261,7 +1303,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1275,7 +1317,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1289,7 +1331,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1303,7 +1345,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1317,7 +1359,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1331,7 +1373,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1345,7 +1387,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1359,7 +1401,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -1373,7 +1415,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1387,7 +1429,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1401,7 +1443,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1415,7 +1457,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -1429,7 +1471,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1443,7 +1485,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1457,7 +1499,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1471,7 +1513,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1485,7 +1527,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1499,7 +1541,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1513,7 +1555,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1527,7 +1569,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1541,7 +1583,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1555,7 +1597,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1569,7 +1611,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1583,7 +1625,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1597,7 +1639,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   },
   {
@@ -1611,7 +1653,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-13T23:08:42Z",
+   "last_ok": "2026-12-14T01:36:47Z",
    "last_new": ""
   }
  ],
