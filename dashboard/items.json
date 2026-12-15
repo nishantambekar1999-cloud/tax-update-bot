@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-12-15T13:38:09Z",
+ "generated_at": "2026-12-15T15:39:39Z",
  "schema": 2,
  "items": [
+  {
+   "id": "ce942bc75469c7bc",
+   "title": "Recording Transit Fee As Expense In P&L Account Does Not Prove Burden Passed On To Buyers: Allahabad HC Directs Refund Of Levy",
+   "summary": "The Allahabad High Court at Lucknow has recently held that merely recording a disputed transit fee as an expense in the profit and loss account does not establish that a manufacturer passed on the...",
+   "link": "https://www.livelaw.in/high-court/allahabad-high-court/entry-as-expenditure-in-pl-account-doesnt-show-burden-was-passed-on-to-buyers-allahabad-high-court-directs-refund-of-invalid-levy-562727",
+   "country": "IN",
+   "source": "LiveLaw tax judgments (SC/HC)",
+   "source_id": "in-livelaw-tax",
+   "type": "court",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-15T15:39:39Z"
+  },
+  {
+   "id": "9a4acde5a1c96b2d",
+   "title": "Faceless Assessment | Assessee Who Requested Personal Hearing Can't Be Denied It For Not Clicking 'Seek VC' Button : Supreme Court",
+   "summary": "\" If a portal rejects a request for hearing because the software accepts only the click of button, the error lies with the technology and not with the Assessee,\" the Court said.",
+   "link": "https://www.livelaw.in/supreme-court/faceless-assessment-assessee-cant-be-denied-personal-hearing-despite-request-for-not-clicking-seek-vc-button-supreme-court-562711",
+   "country": "IN",
+   "source": "LiveLaw tax judgments (SC/HC)",
+   "source_id": "in-livelaw-tax",
+   "type": "court",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-15T15:39:39Z"
+  },
   {
    "id": "b121768268cfd084",
    "title": "S.R.O2375(I)/2026 - Draft rules consideration of amendments in common reporting standards in the Income Tax Rules, 2002",
@@ -1947,7 +1975,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -1961,7 +1989,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -1975,8 +2003,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
-   "last_new": "2026-12-15T13:38:09Z"
+   "last_ok": "2026-12-15T15:39:39Z",
+   "last_new": "2026-12-15T15:39:39Z"
   },
   {
    "id": "big4-p2",
@@ -1989,8 +2017,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
-   "last_new": "2026-12-15T11:40:43Z"
+   "last_ok": "2026-12-15T15:39:39Z",
+   "last_new": "2026-12-15T15:39:39Z"
   },
   {
    "id": "vatcalc",
@@ -2003,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T07:54:58Z"
   },
   {
@@ -2017,7 +2045,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T13:38:09Z"
   },
   {
@@ -2031,7 +2059,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T09:59:36Z"
   },
   {
@@ -2045,8 +2073,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
-   "last_new": "2026-12-14T10:53:49Z"
+   "last_ok": "2026-12-15T15:39:39Z",
+   "last_new": "2026-12-15T15:39:39Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -2059,7 +2087,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
   {
@@ -2073,7 +2101,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2087,7 +2115,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -2101,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2115,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2129,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2143,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2157,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2171,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2182,10 +2210,10 @@
    "kind": "page",
    "url": "https://www.mof.gov.my/portal/en/news/press-release",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mof.gov.my', port=443): Max retries exceeded with url: /portal/en/news/press-release (Caused by ConnectTimeoutError(<HTTPSConnecti",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2199,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2213,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2227,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2241,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2255,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2269,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2283,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2297,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2339,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2353,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T07:54:58Z"
   },
   {
@@ -2367,8 +2395,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
-   "last_new": ""
+   "last_ok": "2026-12-15T15:39:39Z",
+   "last_new": "2026-12-15T15:39:39Z"
   },
   {
    "id": "qa-gta-news",
@@ -2378,10 +2406,10 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/media-center/news",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gta.gov.qa', port=443): Max retries exceeded with url: /en/media-center/news (Caused by ConnectTimeoutError(<HTTPSConnection(host='gta",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -2392,10 +2420,10 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/global-minimum",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gta.gov.qa', port=443): Max retries exceeded with url: /en/global-minimum (Caused by ConnectTimeoutError(<HTTPSConnection(host='gta.go",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2406,10 +2434,10 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/decisions",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gta.gov.qa', port=443): Max retries exceeded with url: /en/decisions (Caused by ConnectTimeoutError(<HTTPSConnection(host='gta.gov.qa'",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2420,10 +2448,10 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/circulars",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gta.gov.qa', port=443): Max retries exceeded with url: /en/circulars (Caused by ConnectTimeoutError(<HTTPSConnection(host='gta.gov.qa'",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2437,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2451,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2465,7 +2493,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2479,7 +2507,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2493,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2504,10 +2532,10 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
-   "last_ok": "2026-12-15T11:40:43Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2521,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -2535,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2549,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": "2026-12-15T13:38:09Z"
   },
   {
@@ -2563,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   },
   {
@@ -2577,10 +2605,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T13:38:09Z",
+   "last_ok": "2026-12-15T15:39:39Z",
    "last_new": ""
   }
  ],
- "sources_ok": 40,
+ "sources_ok": 46,
  "sources_total": 46
 }
