@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-15T03:39:23Z",
+ "generated_at": "2026-12-15T05:42:45Z",
  "schema": 2,
  "items": [
+  {
+   "id": "39a352f047c5cb52",
+   "title": "Notification of a pending audit or investigation",
+   "summary": "This draft Standard Practice Statement sets out the Commissioner’s practice for notifying taxpayers of a pending audit or investigation, and when the audit or investigation starts for the purpose of applying a reduction in penalty for voluntary disclosure of tax shortfall under s 141G of the Tax Administration Act ...",
+   "link": "https://www.taxtechnical.ird.govt.nz/consultations/2026/ed0262",
+   "country": "NZ",
+   "source": "NZ IR tax technical",
+   "source_id": "nz-taxtech",
+   "type": "authority",
+   "tier": 2,
+   "urgent": false,
+   "date": "",
+   "first_seen": "2026-12-15T05:42:45Z"
+  },
   {
    "id": "8afe1744382a5c4b",
    "title": "Federal Tax Authority becomes the 55th member of the Global Forum",
@@ -1835,7 +1849,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -1849,7 +1863,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -1860,9 +1874,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricing%22)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricin",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-15T03:39:23Z"
   },
@@ -1874,9 +1888,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pill",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-15T03:39:23Z"
   },
@@ -1891,7 +1905,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -1905,8 +1919,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
-   "last_new": "2026-12-15T03:39:23Z"
+   "last_ok": "2026-12-15T05:42:45Z",
+   "last_new": "2026-12-15T05:42:45Z"
   },
   {
    "id": "sg-slw-all",
@@ -1919,7 +1933,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-14T14:57:44Z"
   },
   {
@@ -1930,9 +1944,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&g",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T10:53:49Z"
   },
@@ -1944,9 +1958,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
@@ -1958,9 +1972,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
@@ -1972,9 +1986,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
    "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
@@ -1989,7 +2003,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2003,7 +2017,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2017,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2031,7 +2045,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2045,7 +2059,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2059,7 +2073,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2073,7 +2087,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2087,7 +2101,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2101,7 +2115,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2115,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2129,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2143,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2157,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2171,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2185,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2199,7 +2213,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2213,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2227,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2241,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2255,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2269,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -2283,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2297,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -2423,8 +2437,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
-   "last_new": ""
+   "last_ok": "2026-12-15T05:42:45Z",
+   "last_new": "2026-12-15T05:42:45Z"
   },
   {
    "id": "pk-fbr",
@@ -2437,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2451,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   },
   {
@@ -2465,10 +2479,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "last_ok": "2026-12-15T05:42:45Z",
    "last_new": ""
   }
  ],
- "sources_ok": 46,
+ "sources_ok": 40,
  "sources_total": 46
 }
