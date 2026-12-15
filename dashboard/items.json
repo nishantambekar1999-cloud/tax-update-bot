@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-15T05:42:45Z",
+ "generated_at": "2026-12-15T07:54:58Z",
  "schema": 2,
  "items": [
+  {
+   "id": "9f2f4eb8c1c6376e",
+   "title": "Notification no 165 2026",
+   "summary": "THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC ii)] MINISTRY OF FINANCE (Department of Revenue) NOTIFICATION New Delhi, the th December, 2026 (Income-Tax) S.O.",
+   "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf",
+   "country": "IN",
+   "source": "Income Tax e-Filing latest news",
+   "source_id": "in-efiling-news",
+   "type": "authority",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-15T07:54:58Z"
+  },
   {
    "id": "39a352f047c5cb52",
    "title": "Notification of a pending audit or investigation",
@@ -1767,6 +1781,20 @@
    "first_seen": "2026-12-14T14:57:44Z"
   },
   {
+   "id": "bb0ea065211e5759",
+   "title": "Taxation and Electronic Commerce - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSXU1N1VMV1Z5d01lYkdMcUh0WTdJdWtyNUswUjNhUkZORTVzQi1NRUNtMlVydlhYblJqNW5BeGdxdlVvUmpnUHB2cmEyT2NLc3Z1VjU1bmIya0hNZzQ5azZZazdvMjFOa2xOd2JuWDlTbEZEMHRtdUxQQkU4dG9RZ1ZFdWRVMmRqdVdJdGFrUTBsbUZNOXc?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-05",
+   "first_seen": "2026-12-15T07:54:58Z"
+  },
+  {
    "id": "26f2fc7d2257d26d",
    "title": "Dividend Tax Fraud - OECD",
    "summary": "",
@@ -1849,7 +1877,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -1863,7 +1891,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -1874,11 +1902,11 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricing%22)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricin",
-   "last_ok": "2026-12-15T03:39:23Z",
-   "last_new": "2026-12-15T03:39:23Z"
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
+   "last_new": "2026-12-15T07:54:58Z"
   },
   {
    "id": "big4-p2",
@@ -1888,11 +1916,11 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pill",
-   "last_ok": "2026-12-15T03:39:23Z",
-   "last_new": "2026-12-15T03:39:23Z"
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
+   "last_new": "2026-12-15T07:54:58Z"
   },
   {
    "id": "vatcalc",
@@ -1905,8 +1933,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
-   "last_new": "2026-12-15T01:36:03Z"
+   "last_ok": "2026-12-15T07:54:58Z",
+   "last_new": "2026-12-15T07:54:58Z"
   },
   {
    "id": "govhk-press",
@@ -1919,8 +1947,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
-   "last_new": "2026-12-15T05:42:45Z"
+   "last_ok": "2026-12-15T07:54:58Z",
+   "last_new": "2026-12-15T07:54:58Z"
   },
   {
    "id": "sg-slw-all",
@@ -1933,7 +1961,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-14T14:57:44Z"
   },
   {
@@ -1944,10 +1972,10 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&g",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-14T10:53:49Z"
   },
   {
@@ -1958,10 +1986,10 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
   {
@@ -1972,10 +2000,10 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -1986,10 +2014,10 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
-   "last_ok": "2026-12-15T03:39:23Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -2003,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2017,7 +2045,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2031,7 +2059,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2045,7 +2073,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2059,7 +2087,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2073,7 +2101,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2087,7 +2115,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2101,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2115,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2129,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2143,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2157,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2171,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2185,7 +2213,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2199,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2213,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2227,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2241,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2255,8 +2283,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
-   "last_new": ""
+   "last_ok": "2026-12-15T07:54:58Z",
+   "last_new": "2026-12-15T07:54:58Z"
   },
   {
    "id": "in-livelaw-tax",
@@ -2269,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2283,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -2297,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -2437,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2451,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2465,7 +2493,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   },
   {
@@ -2479,10 +2507,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T05:42:45Z",
+   "last_ok": "2026-12-15T07:54:58Z",
    "last_new": ""
   }
  ],
- "sources_ok": 40,
+ "sources_ok": 46,
  "sources_total": 46
 }
