@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:36:03Z",
+ "generated_at": "2026-12-15T03:39:23Z",
  "schema": 2,
  "items": [
   {
@@ -1725,6 +1725,20 @@
    "first_seen": "2026-12-12T18:47:19Z"
   },
   {
+   "id": "44b0962911c8e6b3",
+   "title": "Environmentally Related Taxes in OECD Countries - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZy1RTFZxS0dVNl9DU3p0aDJscng1enZEZU43NjFVZVZRb3o4NmYyaDU0Z193TVdid0x0QUU5eUhEZF92cWVlcEc4N1NxQjRLVzVCLW1GcjhFcW9IUjhPWEcxa0FWNDNNQzVCb1RiRndMNWV2VGRGVmpyYkhheUpDd1NTcUFJUVZHOWdBSE1UeEdYaDJza2lxU1plVHVmSUlaVGR4dmtCWldOdw?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-11-20",
+   "first_seen": "2026-12-15T03:39:23Z"
+  },
+  {
    "id": "8a64ae034a6b6b60",
    "title": "Taxation of SMEs - OECD",
    "summary": "",
@@ -1767,6 +1781,20 @@
    "first_seen": "2026-12-13T18:04:44Z"
   },
   {
+   "id": "6d7d7ac12b049838",
+   "title": "Measuring effective taxation of housing - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGNQYkRzWExjMlYxdmN6QjBGdmE2RUs4aENicUt5YUVQYUFuQlczSDNqZ2lNVWNEMm1jakZ0RjFqNXVfcUYxbWJOQkY3WXlMUHhaSGhCMktGLVY0TmRiRWszaUJoYWlNWWNkbGdJbHZUNlNSMkFqRHF5ZlllUXBJRVY5aUw1cE45NDd2b3BMMXhfMlpqWS1ZLQ?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-02",
+   "first_seen": "2026-12-15T03:39:23Z"
+  },
+  {
    "id": "b54850b05de38b6e",
    "title": "The design of presumptive tax regimes - OECD",
    "summary": "",
@@ -1807,7 +1835,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -1821,7 +1849,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -1835,8 +1863,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
-   "last_new": "2026-12-15T01:36:03Z"
+   "last_ok": "2026-12-15T03:39:23Z",
+   "last_new": "2026-12-15T03:39:23Z"
   },
   {
    "id": "big4-p2",
@@ -1849,8 +1877,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
-   "last_new": "2026-12-15T01:36:03Z"
+   "last_ok": "2026-12-15T03:39:23Z",
+   "last_new": "2026-12-15T03:39:23Z"
   },
   {
    "id": "vatcalc",
@@ -1863,7 +1891,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -1877,8 +1905,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
-   "last_new": "2026-12-15T01:36:03Z"
+   "last_ok": "2026-12-15T03:39:23Z",
+   "last_new": "2026-12-15T03:39:23Z"
   },
   {
    "id": "sg-slw-all",
@@ -1891,7 +1919,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T14:57:44Z"
   },
   {
@@ -1905,7 +1933,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T10:53:49Z"
   },
   {
@@ -1919,7 +1947,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
   {
@@ -1933,7 +1961,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -1947,7 +1975,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -1961,7 +1989,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -1975,7 +2003,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -1989,7 +2017,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2003,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2017,7 +2045,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2031,7 +2059,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2045,7 +2073,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2059,7 +2087,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2073,7 +2101,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2087,7 +2115,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2101,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2115,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2129,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2143,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2157,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2171,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2185,7 +2213,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2199,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2213,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2227,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2241,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-13T13:18:55Z"
   },
   {
@@ -2255,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2269,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2283,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2297,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": "2026-12-15T01:36:03Z"
   },
   {
@@ -2395,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   },
   {
@@ -2437,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-15T01:36:03Z",
+   "last_ok": "2026-12-15T03:39:23Z",
    "last_new": ""
   }
  ],
