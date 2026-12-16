@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:56:08Z",
+ "generated_at": "2026-12-16T14:50:52Z",
  "schema": 2,
  "items": [
   {
@@ -2143,6 +2143,20 @@
    "urgent": true,
    "date": "2024-07-02",
    "first_seen": "2026-12-13T01:43:15Z"
+  },
+  {
+   "id": "0a27759b8b212bf1",
+   "title": "National Bureau For Revenue - Decision No. (3) for the year 2022 - الجهاز الوطني للإيرادات",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IaGhFS3pTTFFTR01DSW12Y3pKR25xOVFjcVgtb280Y0d0WDZyZFNvenhCRzY5VzhSdG9EVWdjd1RTLTNzUXpMb2JRY0xzUU1LbkRjRE4xRkxFY25WY3dR?oc=5",
+   "country": "BH",
+   "source": "Bahrain NBR official site",
+   "source_id": "bh-nbr-site",
+   "type": "authority",
+   "tier": 2,
+   "urgent": false,
+   "date": "2022-09-06",
+   "first_seen": "2026-12-16T14:50:52Z"
   }
  ],
  "sources": [
@@ -2157,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2171,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2185,8 +2199,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
-   "last_new": "2026-12-16T09:52:45Z"
+   "last_ok": "2026-12-16T14:50:52Z",
+   "last_new": "2026-12-16T14:50:52Z"
   },
   {
    "id": "big4-p2",
@@ -2199,8 +2213,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
-   "last_new": "2026-12-16T07:57:07Z"
+   "last_ok": "2026-12-16T14:50:52Z",
+   "last_new": "2026-12-16T14:50:52Z"
   },
   {
    "id": "vatcalc",
@@ -2213,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2227,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2241,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2255,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T07:57:07Z"
   },
   {
@@ -2266,9 +2280,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "last_ok": "2026-12-16T13:56:08Z",
    "last_new": "2026-12-16T12:51:59Z"
   },
@@ -2283,8 +2297,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
-   "last_new": "2026-12-16T08:55:52Z"
+   "last_ok": "2026-12-16T14:50:52Z",
+   "last_new": "2026-12-16T14:50:52Z"
   },
   {
    "id": "om-ota-site",
@@ -2297,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2311,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2437,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2451,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2465,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2479,7 +2493,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2493,7 +2507,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2507,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2521,7 +2535,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2535,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2549,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2563,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2577,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2591,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2605,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2619,7 +2633,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2633,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2647,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2661,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2675,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2689,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2703,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2714,9 +2728,9 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
    "last_ok": "2026-12-16T13:56:08Z",
    "last_new": ""
   },
@@ -2731,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -2745,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2759,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": "2026-12-16T12:51:59Z"
   },
   {
@@ -2773,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   },
   {
@@ -2787,10 +2801,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T13:56:08Z",
+   "last_ok": "2026-12-16T14:50:52Z",
    "last_new": ""
   }
  ],
- "sources_ok": 46,
+ "sources_ok": 44,
  "sources_total": 46
 }
