@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:43:28Z",
+ "generated_at": "2026-12-16T03:41:24Z",
  "schema": 2,
  "items": [
   {
@@ -1011,6 +1011,20 @@
    "first_seen": "2026-12-12T18:39:41Z"
   },
   {
+   "id": "9576006f6f1e54b1",
+   "title": "Value-added taxes - Main design features and trends: Consumption Tax Trends 2026 - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUU5sSVg1ejJQR2FEaDNRMHBQMWhqemxtTTdpMU9idnpyQW1DNGd5NmJlcFJqWm5ic3F4aGd6NVRwbzJpVlU5RHBZRGM1MUJQdkhJT1BFMGRxajh3NXFqaDJhQnVTMEdJM0dyU2lyUUxONzZqQ0pNNEI0QkViYUJUc0NjN3YyaFl1SUhDWndVd0ZmQWV0YnZNbnp1MjZBSGpjQVhIaFdwVHNIcVM1aVQ4YjQ2N2VaT3pzTU44MnZnOHlIaE9ZS0RlVFBsZlhJWTh6aGF3dHY4SlBBV19rY3RBbk1haDBhT3M?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2026-12-10",
+   "first_seen": "2026-12-16T03:41:24Z"
+  },
+  {
    "id": "ff3e6ab34274fd74",
    "title": "Full Report: Consumption Tax Trends 2026 - OECD",
    "summary": "",
@@ -2017,7 +2031,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2031,7 +2045,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2045,8 +2059,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
-   "last_new": "2026-12-16T02:43:28Z"
+   "last_ok": "2026-12-16T03:41:24Z",
+   "last_new": "2026-12-16T03:41:24Z"
   },
   {
    "id": "big4-p2",
@@ -2059,7 +2073,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-16T02:43:28Z"
   },
   {
@@ -2073,7 +2087,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-16T01:10:14Z"
   },
   {
@@ -2087,8 +2101,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
-   "last_new": "2026-12-16T02:43:28Z"
+   "last_ok": "2026-12-16T03:41:24Z",
+   "last_new": "2026-12-16T03:41:24Z"
   },
   {
    "id": "sg-slw-all",
@@ -2101,7 +2115,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T09:59:36Z"
   },
   {
@@ -2115,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T15:39:39Z"
   },
   {
@@ -2129,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
   {
@@ -2143,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2157,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -2171,7 +2185,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2185,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2199,7 +2213,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2213,7 +2227,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2227,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2241,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2255,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2269,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2283,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2297,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2409,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2423,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T07:54:58Z"
   },
   {
@@ -2437,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T15:39:39Z"
   },
   {
@@ -2448,8 +2462,8 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/media-center/news",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
+   "status": "failing",
+   "fails": 3,
    "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://gta.gov.qa/en/media-center/news",
    "last_ok": "2026-12-15T23:17:32Z",
    "last_new": "2026-12-13T13:18:55Z"
@@ -2462,8 +2476,8 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/global-minimum",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
+   "status": "failing",
+   "fails": 3,
    "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://gta.gov.qa/en/global-minimum",
    "last_ok": "2026-12-15T23:17:32Z",
    "last_new": ""
@@ -2476,8 +2490,8 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/decisions",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
+   "status": "failing",
+   "fails": 3,
    "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://gta.gov.qa/en/decisions",
    "last_ok": "2026-12-15T23:17:32Z",
    "last_new": ""
@@ -2490,8 +2504,8 @@
    "kind": "page",
    "url": "https://gta.gov.qa/en/circulars",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
+   "status": "failing",
+   "fails": 3,
    "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://gta.gov.qa/en/circulars",
    "last_ok": "2026-12-15T23:17:32Z",
    "last_new": ""
@@ -2507,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2521,7 +2535,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2535,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2549,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2563,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2577,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2591,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -2605,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2619,7 +2633,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": "2026-12-15T13:38:09Z"
   },
   {
@@ -2633,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   },
   {
@@ -2647,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T02:43:28Z",
+   "last_ok": "2026-12-16T03:41:24Z",
    "last_new": ""
   }
  ],
