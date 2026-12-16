@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-12-16T07:57:07Z",
+ "generated_at": "2026-12-16T08:55:52Z",
  "schema": 2,
  "items": [
+  {
+   "id": "233a0bb2d690c202",
+   "title": "Streamlined Procedures for Ownership Change No-Objection Requests on the Dhareeba Platform",
+   "summary": "As part of its ongoing efforts to enhance services and strengthen communication with taxpayers, the General Tax Authority has introduced improvements to the service for requesting a no-objection to a change of ownership through the Dhareeba digital platform. The improvements aim to simplify procedur",
+   "link": "https://gta.gov.qa/en/media-center/news/streamlined-procedures-for-ownership-change-no-objection-requests-on-the-dh",
+   "country": "QA",
+   "source": "Qatar GTA news",
+   "source_id": "qa-gta-news",
+   "type": "authority",
+   "tier": 2,
+   "urgent": false,
+   "date": "",
+   "first_seen": "2026-12-16T08:55:52Z"
+  },
+  {
+   "id": "03faf07175156160",
+   "title": "Sales Tax General Order No. 44 of 2026 - Amendment to STGO 16/2026 dated 06.08.2026 Application of Sales Tax at the Rate of Rupees Five per Unit of Electricity Consumed by Iron and Steel Manufacturers (Melters, Re-Rollers and Composite Units)",
+   "summary": "Government of Pakistan Revenue Division Federal Board of Revenue Inland Revenue ***** C.No. 1(202) ST-L&P/2026/140 563 -R Islamabad, the 16 th December, 2026 Sales Tax General Order No. 44 of 2026 Subject: Amendment to STGO 16/2026 Dated 06.08.2026.",
+   "link": "https://www.fbr.gov.pk/Downloads/?id=90956&Type=Docs",
+   "country": "PK",
+   "source": "Pakistan FBR",
+   "source_id": "pk-fbr",
+   "type": "authority",
+   "tier": 3,
+   "urgent": false,
+   "date": "",
+   "first_seen": "2026-12-16T08:55:52Z"
+  },
   {
    "id": "5860a5c408af9a0d",
    "title": "China e-invoicing opens up Consumption Tax reform 2027",
@@ -1949,6 +1977,20 @@
    "first_seen": "2026-12-15T03:39:23Z"
   },
   {
+   "id": "a69b8b21d14a5462",
+   "title": "National Bureau For Revenue - Decree-Law No. (11) of 2024 - الجهاز الوطني للإيرادات",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JcXAwUUdFU052QmZFNER3TkFuM2Ewa1hVOTcyMnp4YjVZcFRVWF9qSTJzNzE1RFpraU1INW5xSTJnWjJGcVU2WFJuVTItckJGOEhpVW9saUE4ZVAxd0xrQXFmMHA5akk?oc=5",
+   "country": "BH",
+   "source": "Bahrain NBR official site",
+   "source_id": "bh-nbr-site",
+   "type": "authority",
+   "tier": 2,
+   "urgent": false,
+   "date": "2024-09-02",
+   "first_seen": "2026-12-16T08:55:52Z"
+  },
+  {
    "id": "593bc1058ac8afd2",
    "title": "Technology Tools to Tackle Tax Evasion and Tax Fraud - OECD",
    "summary": "",
@@ -2087,7 +2129,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2101,7 +2143,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2115,7 +2157,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-16T07:57:07Z"
   },
   {
@@ -2129,7 +2171,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-16T07:57:07Z"
   },
   {
@@ -2143,8 +2185,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-16T07:57:07Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "govhk-press",
@@ -2157,8 +2199,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-16T07:57:07Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "sg-slw-all",
@@ -2171,8 +2213,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-15T09:59:36Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "in-courts-taxscan",
@@ -2182,9 +2224,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=",
    "last_ok": "2026-12-16T07:57:07Z",
    "last_new": "2026-12-16T07:57:07Z"
   },
@@ -2199,7 +2241,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-14T23:24:33Z"
   },
   {
@@ -2213,8 +2255,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": ""
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "om-ota-site",
@@ -2227,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-14T03:38:51Z"
   },
   {
@@ -2241,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2255,7 +2297,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2269,7 +2311,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2283,7 +2325,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2297,7 +2339,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2311,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2325,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2339,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2353,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2378,10 +2420,10 @@
    "kind": "page",
    "url": "https://www.ird.gov.hk/eng/ppr/dip.htm",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ChunkedEncodingError: Response ended prematurely",
-   "last_ok": "2026-12-16T06:53:31Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2437,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2451,7 +2493,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2465,7 +2507,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2479,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2493,8 +2535,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-15T07:54:58Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "in-livelaw-tax",
@@ -2507,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2521,8 +2563,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-13T13:18:55Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "qa-gta-gmt",
@@ -2535,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2549,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2563,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2577,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2591,7 +2633,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2605,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2619,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2633,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2647,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2661,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -2675,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2689,8 +2731,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
-   "last_new": "2026-12-15T13:38:09Z"
+   "last_ok": "2026-12-16T08:55:52Z",
+   "last_new": "2026-12-16T08:55:52Z"
   },
   {
    "id": "kh-gdt",
@@ -2703,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   },
   {
@@ -2717,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T07:57:07Z",
+   "last_ok": "2026-12-16T08:55:52Z",
    "last_new": ""
   }
  ],
