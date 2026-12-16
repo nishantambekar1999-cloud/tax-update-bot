@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:43:47Z",
+ "generated_at": "2026-12-16T19:38:39Z",
  "schema": 2,
  "items": [
   {
@@ -2199,7 +2199,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2213,7 +2213,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2224,9 +2224,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricing%22)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:oecd.org+(tax+OR+%22minimum+tax%22+OR+BEPS+OR+MLI+OR+%22transfer+pricin",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T18:43:47Z"
   },
@@ -2238,9 +2238,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pill",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T18:43:47Z"
   },
@@ -2255,7 +2255,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2269,7 +2269,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T15:40:35Z"
   },
   {
@@ -2283,7 +2283,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2294,9 +2294,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&g",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T18:43:47Z"
   },
@@ -2308,9 +2308,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:itatonline.org+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T12:51:59Z"
   },
@@ -2322,9 +2322,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
@@ -2336,9 +2336,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:taxoman.gov.om+when:14d&hl=en&gl=AE&ceid=AE:en",
    "last_ok": "2026-12-16T18:43:47Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
@@ -2353,7 +2353,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2367,7 +2367,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2381,7 +2381,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2395,7 +2395,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2409,7 +2409,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2437,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2451,7 +2451,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2465,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2479,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2493,7 +2493,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2507,7 +2507,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2521,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2535,7 +2535,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2549,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2563,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2577,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2591,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-14T08:18:43Z"
   },
   {
@@ -2605,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2619,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2633,7 +2633,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2647,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2661,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2675,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2689,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2703,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2717,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2731,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2745,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2759,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2773,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -2787,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-15T05:42:45Z"
   },
   {
@@ -2801,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": "2026-12-16T12:51:59Z"
   },
   {
@@ -2815,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   },
   {
@@ -2829,10 +2829,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-16T18:43:47Z",
+   "last_ok": "2026-12-16T19:38:39Z",
    "last_new": ""
   }
  ],
- "sources_ok": 46,
+ "sources_ok": 40,
  "sources_total": 46
 }
