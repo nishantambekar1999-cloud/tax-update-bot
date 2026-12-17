@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:37:55Z",
+ "generated_at": "2026-12-17T12:49:19Z",
  "schema": 2,
  "items": [
   {
@@ -2243,6 +2243,20 @@
    "first_seen": "2026-12-17T08:51:22Z"
   },
   {
+   "id": "01d81347b93be895",
+   "title": "Tax Challenges Arising from the Digitalisation of the Economy – Subject to Tax Rule (Pillar Two) - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNmFLelNlbzVadGM5N3p0VnhPbHFGczUyamVvYUlMVXVlZDd2WWUtWXlaMHZ2T25lcnJMUGxPaTZvNkl4ZEY3SDVfRExMN0tkOG5JMkprTU5manhWeGpWemZGNGRaZXBlaDVfNUdjMGpnU1J0dFdRSUx4ejUyQlZYcFZob19IVTN0V3NUU2NSZHdkblVMUXBnMWRvcFQyMjRDVzVIT2ptSXpIeXJ6TFdXbl9rYTd4YzFNbHdyR2hWYzRzTUE2SWlRUWI4cm9vWkZISWlqTmJOZDdRVVI2bWsw?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-08",
+   "first_seen": "2026-12-17T12:49:19Z"
+  },
+  {
    "id": "09f782ab0a309ea6",
    "title": "Tax Incentives and the Global Minimum Corporate Tax - OECD",
    "summary": "",
@@ -2409,7 +2423,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2423,7 +2437,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2437,8 +2451,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
-   "last_new": "2026-12-17T09:48:09Z"
+   "last_ok": "2026-12-17T12:49:19Z",
+   "last_new": "2026-12-17T12:49:19Z"
   },
   {
    "id": "big4-p2",
@@ -2451,7 +2465,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-17T10:43:04Z"
   },
   {
@@ -2465,7 +2479,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2479,8 +2493,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
-   "last_new": "2026-12-17T11:37:55Z"
+   "last_ok": "2026-12-17T12:49:19Z",
+   "last_new": "2026-12-17T12:49:19Z"
   },
   {
    "id": "sg-slw-all",
@@ -2493,7 +2507,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-17T10:43:04Z"
   },
   {
@@ -2507,7 +2521,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T18:43:47Z"
   },
   {
@@ -2521,7 +2535,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T12:51:59Z"
   },
   {
@@ -2535,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2549,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2563,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2574,9 +2588,9 @@
    "kind": "page",
    "url": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/ketetapan-umum/ (Caused by NameResolutionError(\"HTTPSConn",
    "last_ok": "2026-12-17T11:37:55Z",
    "last_new": ""
   },
@@ -2588,9 +2602,9 @@
    "kind": "page",
    "url": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/garis-panduan/ (Caused by NameResolutionError(\"HTTPSConne",
    "last_ok": "2026-12-17T11:37:55Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
@@ -2602,9 +2616,9 @@
    "kind": "page",
    "url": "https://www.hasil.gov.my/en/perundangan/kes-cukai/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/kes-cukai/ (Caused by NameResolutionError(\"HTTPSConnectio",
    "last_ok": "2026-12-17T11:37:55Z",
    "last_new": ""
   },
@@ -2616,9 +2630,9 @@
    "kind": "page",
    "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/cukai-pegangan/ (Caused by NameResolutionError(\"HTTPSConn",
    "last_ok": "2026-12-17T11:37:55Z",
    "last_new": ""
   },
@@ -2633,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2647,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2661,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2675,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2689,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2703,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2717,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2731,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2745,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2759,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2773,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2787,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2801,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -2815,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2829,7 +2843,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2843,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2857,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2871,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2885,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2899,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2913,7 +2927,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2927,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2941,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2955,7 +2969,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2969,7 +2983,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -2983,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -2997,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-16T20:40:27Z"
   },
   {
@@ -3011,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3025,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   },
   {
@@ -3039,10 +3053,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-17T11:37:55Z",
+   "last_ok": "2026-12-17T12:49:19Z",
    "last_new": ""
   }
  ],
- "sources_ok": 46,
+ "sources_ok": 42,
  "sources_total": 46
 }
