@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:37:37Z",
+ "generated_at": "2026-12-18T17:36:17Z",
  "schema": 2,
  "items": [
   {
@@ -2619,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2633,7 +2633,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2647,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T13:52:05Z"
   },
   {
@@ -2661,8 +2661,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
-   "last_new": "2026-12-18T15:38:04Z"
+   "last_ok": "2026-12-18T17:36:17Z",
+   "last_new": "2026-12-18T17:36:17Z"
   },
   {
    "id": "vatcalc",
@@ -2675,8 +2675,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
-   "last_new": "2026-12-18T13:52:05Z"
+   "last_ok": "2026-12-18T17:36:17Z",
+   "last_new": "2026-12-18T17:36:17Z"
   },
   {
    "id": "govhk-press",
@@ -2689,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T14:45:49Z"
   },
   {
@@ -2703,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T10:43:20Z"
   },
   {
@@ -2717,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T13:52:05Z"
   },
   {
@@ -2731,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T10:43:20Z"
   },
   {
@@ -2745,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2759,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2773,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2787,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2801,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2815,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2829,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2843,7 +2843,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2857,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2871,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2885,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2899,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-18T09:46:36Z"
   },
   {
@@ -2913,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2927,7 +2927,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2941,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2955,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -2966,9 +2966,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
    "last_ok": "2026-12-18T16:37:37Z",
    "last_new": ""
   },
@@ -2981,7 +2981,7 @@
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
    "status": "failing",
-   "fails": 3,
+   "fails": 4,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
    "last_ok": "2026-12-18T13:52:05Z",
    "last_new": ""
@@ -2997,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -3011,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -3025,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3039,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -3053,7 +3053,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3067,7 +3067,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3081,7 +3081,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3095,7 +3095,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3109,7 +3109,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3123,7 +3123,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3137,7 +3137,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3151,7 +3151,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3165,7 +3165,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3179,7 +3179,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3193,7 +3193,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -3207,7 +3207,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3221,7 +3221,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3235,7 +3235,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   },
   {
@@ -3249,10 +3249,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T16:37:37Z",
+   "last_ok": "2026-12-18T17:36:17Z",
    "last_new": ""
   }
  ],
- "sources_ok": 45,
+ "sources_ok": 44,
  "sources_total": 46
 }
