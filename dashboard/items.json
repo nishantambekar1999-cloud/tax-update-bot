@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-18T09:46:36Z",
+ "generated_at": "2026-12-18T10:43:20Z",
  "schema": 2,
  "items": [
+  {
+   "id": "6cdb9c21265769b5",
+   "title": "Untitled - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVZhMFQ5Zmh5OW5LNExyTjUzX3lyaEQxTm9PM3IxSjJtbmZPRU9ib2FhYl9ZaWE3SVFZUy1kek1kMTZROFNJaC1wRFV1R2tqT1UyTjFaZEVEbWQzeDRTQzM0bTA0VEpZeGxCcmxTT3FHaVY0RklXdWcyRFhwY2FpRnZsbi1sd084cEFERTVxLU9fRmdlUXA3TGFLNllSY1R4Vktfc0U3ZmhJUXgt?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-18",
+   "first_seen": "2026-12-18T10:43:20Z"
+  },
   {
    "id": "116c2f6383231df7",
    "title": "18 December 2026 18 December 2026 Avoidance of Double Taxation Agreement Between Singapore and Bhutan Enters into Force Double Taxation Agreements",
@@ -2549,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2563,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2577,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-18T00:55:10Z"
   },
   {
@@ -2591,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-18T07:59:53Z"
   },
   {
@@ -2605,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2619,8 +2633,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
-   "last_new": "2026-12-18T09:46:36Z"
+   "last_ok": "2026-12-18T10:43:20Z",
+   "last_new": "2026-12-18T10:43:20Z"
   },
   {
    "id": "sg-slw-all",
@@ -2633,8 +2647,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
-   "last_new": "2026-12-17T10:43:04Z"
+   "last_ok": "2026-12-18T10:43:20Z",
+   "last_new": "2026-12-18T10:43:20Z"
   },
   {
    "id": "in-courts-taxscan",
@@ -2647,8 +2661,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
-   "last_new": "2026-12-18T08:50:17Z"
+   "last_ok": "2026-12-18T10:43:20Z",
+   "last_new": "2026-12-18T10:43:20Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -2661,8 +2675,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
-   "last_new": "2026-12-17T14:48:09Z"
+   "last_ok": "2026-12-18T10:43:20Z",
+   "last_new": "2026-12-18T10:43:20Z"
   },
   {
    "id": "bh-nbr-site",
@@ -2675,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2689,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2703,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2717,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2731,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2745,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2759,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2773,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2784,10 +2798,10 @@
    "kind": "page",
    "url": "https://www.mof.gov.my/portal/en/news/press-release",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mof.gov.my', port=443): Max retries exceeded with url: /portal/en/news/press-release (Caused by ConnectTimeoutError(<HTTPSConnecti",
-   "last_ok": "2026-12-18T08:50:17Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2801,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2815,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2829,7 +2843,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-18T09:46:36Z"
   },
   {
@@ -2843,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2857,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2871,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2885,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2899,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2913,7 +2927,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -2927,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2941,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -2955,7 +2969,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2969,7 +2983,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2983,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2997,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3011,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3025,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3039,7 +3053,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3053,7 +3067,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3067,7 +3081,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3081,7 +3095,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3095,7 +3109,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3107,7 +3121,7 @@
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
    "last_ok": "2026-12-18T08:50:17Z",
    "last_new": ""
@@ -3123,7 +3137,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -3137,7 +3151,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3151,7 +3165,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3165,7 +3179,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   },
   {
@@ -3179,10 +3193,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T09:46:36Z",
+   "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
   }
  ],
- "sources_ok": 44,
+ "sources_ok": 45,
  "sources_total": 46
 }
