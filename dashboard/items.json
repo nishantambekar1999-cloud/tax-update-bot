@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-18T11:39:03Z",
+ "generated_at": "2026-12-18T12:50:09Z",
  "schema": 2,
  "items": [
+  {
+   "id": "963dda796ac4288c",
+   "title": "76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management grows: EY Survey - EY",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON25vcmpuUTFpdGh2QjFnYWg1dHl6X3VhLWUxR0NTeHppUHJHUGd3aDNNbTI5MnFuZGxPTlRuX0FFSzRpcGlOTklleHRJUTdCZS02UmJIN21PbFRiX0hrNkdxa3RpX2VNRE9nenhkM1dROXhFVkNaZGZiU2tNNkd5c1VVT2pfcXNTU0hlUjdmaHBzZVZsb2lVWFkwM042S2lkZW1Xd095YUpUdkVjekNPUE1QeTNGODNGWERTX2dMRjlIcnVzWDVUM2h1TnF6WlJMSHNRTnJkY1hDQUtkY085RzRGTjk4RnZsZ1lZa1c5RmZlcUE?oc=5",
+   "country": "GLOBAL",
+   "source": "Big 4 Pillar Two alerts (APAC/ME)",
+   "source_id": "big4-p2",
+   "type": "advisory",
+   "tier": 2,
+   "urgent": false,
+   "date": "2026-12-18",
+   "first_seen": "2026-12-18T12:50:09Z"
+  },
   {
    "id": "6cdb9c21265769b5",
    "title": "Untitled - itatonline.org",
@@ -2383,6 +2397,20 @@
    "first_seen": "2026-12-17T08:51:22Z"
   },
   {
+   "id": "1e67a67de5c42388",
+   "title": "The OECD's Project on Harmful Tax Practices - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHB0NG9uOW9HYkNKcnpnbE91S1dzcGhMb25aZWwxbEN0aUlsdDJqbnpHSGhJenNZNzNEY2M0by1Obzh2al8wcWVYWGFyMVhoMXBIMElMeDRTNjU1S0cwMFE0MVZSZ0o3YXJ0Z29PNUZzLXV3R2VHNVdMU09OUGR0YnI1ejZJa3ZVdTVKQ2dpN3VfN1U3djdRQWowMFlhYjU3NF9NMQ?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2024-07-08",
+   "first_seen": "2026-12-18T12:50:09Z"
+  },
+  {
    "id": "01d81347b93be895",
    "title": "Tax Challenges Arising from the Digitalisation of the Economy – Subject to Tax Rule (Pillar Two) - OECD",
    "summary": "",
@@ -2563,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2577,7 +2605,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2591,8 +2619,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
-   "last_new": "2026-12-18T00:55:10Z"
+   "last_ok": "2026-12-18T12:50:09Z",
+   "last_new": "2026-12-18T12:50:09Z"
   },
   {
    "id": "big4-p2",
@@ -2605,8 +2633,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
-   "last_new": "2026-12-18T07:59:53Z"
+   "last_ok": "2026-12-18T12:50:09Z",
+   "last_new": "2026-12-18T12:50:09Z"
   },
   {
    "id": "vatcalc",
@@ -2619,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-18T11:39:03Z"
   },
   {
@@ -2633,8 +2661,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
-   "last_new": "2026-12-18T11:39:03Z"
+   "last_ok": "2026-12-18T12:50:09Z",
+   "last_new": "2026-12-18T12:50:09Z"
   },
   {
    "id": "sg-slw-all",
@@ -2647,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-18T10:43:20Z"
   },
   {
@@ -2661,8 +2689,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
-   "last_new": "2026-12-18T10:43:20Z"
+   "last_ok": "2026-12-18T12:50:09Z",
+   "last_new": "2026-12-18T12:50:09Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -2675,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-18T10:43:20Z"
   },
   {
@@ -2689,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2703,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2717,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2731,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2745,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2759,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2773,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2787,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2801,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2815,7 +2843,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2829,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2843,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-18T09:46:36Z"
   },
   {
@@ -2857,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2871,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2885,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2897,7 +2925,7 @@
    "url": "https://mof.gov.ae/en/financial-legislation/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/financial-legislation/ (Caused by SSLError(SSLCertVerificationError(1, '[SS",
    "last_ok": "2026-12-18T10:43:20Z",
    "last_new": ""
@@ -2913,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2927,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -2939,7 +2967,7 @@
    "url": "https://mof.gov.ae/en/media-center/news/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C",
    "last_ok": "2026-12-18T10:43:20Z",
    "last_new": "2026-12-13T15:06:37Z"
@@ -2955,7 +2983,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -2969,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2983,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2997,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3011,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3025,7 +3053,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3039,7 +3067,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3053,7 +3081,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3067,7 +3095,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3081,7 +3109,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3095,7 +3123,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3109,7 +3137,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3123,7 +3151,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3137,7 +3165,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -3151,7 +3179,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3165,7 +3193,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3179,7 +3207,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   },
   {
@@ -3193,7 +3221,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T11:39:03Z",
+   "last_ok": "2026-12-18T12:50:09Z",
    "last_new": ""
   }
  ],
