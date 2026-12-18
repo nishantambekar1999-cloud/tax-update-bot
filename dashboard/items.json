@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:42:19Z",
+ "generated_at": "2026-12-18T06:54:56Z",
  "schema": 2,
  "items": [
   {
@@ -2535,7 +2535,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2549,7 +2549,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2563,7 +2563,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-18T00:55:10Z"
   },
   {
@@ -2577,7 +2577,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-18T02:46:14Z"
   },
   {
@@ -2591,7 +2591,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2605,8 +2605,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
-   "last_new": "2026-12-18T05:42:19Z"
+   "last_ok": "2026-12-18T06:54:56Z",
+   "last_new": "2026-12-18T06:54:56Z"
   },
   {
    "id": "sg-slw-all",
@@ -2619,7 +2619,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T10:43:04Z"
   },
   {
@@ -2633,8 +2633,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
-   "last_new": "2026-12-18T04:47:01Z"
+   "last_ok": "2026-12-18T06:54:56Z",
+   "last_new": "2026-12-18T06:54:56Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -2647,7 +2647,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T14:48:09Z"
   },
   {
@@ -2661,7 +2661,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2675,7 +2675,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2689,7 +2689,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2703,7 +2703,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2717,7 +2717,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2731,7 +2731,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2745,7 +2745,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2759,7 +2759,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2770,10 +2770,10 @@
    "kind": "page",
    "url": "https://www.mof.gov.my/portal/en/news/press-release",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mof.gov.my', port=443): Max retries exceeded with url: /portal/en/news/press-release (Caused by ConnectTimeoutError(<HTTPSConnecti",
-   "last_ok": "2026-12-18T04:47:01Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2787,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2801,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2815,7 +2815,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2829,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2843,7 +2843,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2857,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2871,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2885,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2899,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2913,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-13T15:06:37Z"
   },
   {
@@ -2927,7 +2927,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -2941,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2955,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -2969,7 +2969,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -2983,7 +2983,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -2997,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3011,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3025,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3039,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3053,7 +3053,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3067,7 +3067,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3081,7 +3081,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3092,10 +3092,10 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
-   "last_ok": "2026-12-18T04:47:01Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3109,7 +3109,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -3123,7 +3123,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3137,7 +3137,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3151,7 +3151,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   },
   {
@@ -3165,10 +3165,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-18T05:42:19Z",
+   "last_ok": "2026-12-18T06:54:56Z",
    "last_new": ""
   }
  ],
- "sources_ok": 44,
+ "sources_ok": 46,
  "sources_total": 46
 }
