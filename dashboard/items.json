@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:51:13Z",
+ "generated_at": "2026-12-20T01:46:38Z",
  "schema": 2,
  "items": [
   {
@@ -2773,7 +2773,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -2787,7 +2787,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -2801,7 +2801,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-19T23:27:47Z"
   },
   {
@@ -2815,8 +2815,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
-   "last_new": "2026-12-20T00:51:13Z"
+   "last_ok": "2026-12-20T01:46:38Z",
+   "last_new": "2026-12-20T01:46:38Z"
   },
   {
    "id": "vatcalc",
@@ -2829,7 +2829,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-20T00:51:13Z"
   },
   {
@@ -2843,8 +2843,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
-   "last_new": "2026-12-19T23:27:47Z"
+   "last_ok": "2026-12-20T01:46:38Z",
+   "last_new": "2026-12-20T01:46:38Z"
   },
   {
    "id": "sg-slw-all",
@@ -2857,7 +2857,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-18T10:43:20Z"
   },
   {
@@ -2871,7 +2871,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-19T17:29:08Z"
   },
   {
@@ -2885,7 +2885,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-18T23:29:28Z"
   },
   {
@@ -2899,7 +2899,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-16T14:50:52Z"
   },
   {
@@ -2913,7 +2913,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-16T13:56:08Z"
   },
   {
@@ -2927,7 +2927,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -2941,7 +2941,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -2955,7 +2955,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-17T08:51:22Z"
   },
   {
@@ -2969,7 +2969,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -2983,7 +2983,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -2997,7 +2997,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3011,7 +3011,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3025,7 +3025,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3039,7 +3039,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3053,7 +3053,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-18T09:46:36Z"
   },
   {
@@ -3067,7 +3067,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3081,7 +3081,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3095,7 +3095,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3109,7 +3109,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3120,10 +3120,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
-   "last_ok": "2026-12-19T23:27:47Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3134,10 +3134,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
-   "last_ok": "2026-12-19T22:30:15Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3149,7 +3149,7 @@
    "url": "https://mof.gov.ae/en/media-center/news/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C",
    "last_ok": "2026-12-19T23:27:47Z",
    "last_new": "2026-12-13T15:06:37Z"
@@ -3165,7 +3165,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-17T11:37:55Z"
   },
   {
@@ -3179,7 +3179,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3193,7 +3193,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-16T04:44:07Z"
   },
   {
@@ -3207,7 +3207,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3221,7 +3221,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3235,7 +3235,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3249,7 +3249,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3263,7 +3263,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3277,7 +3277,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3291,7 +3291,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3305,7 +3305,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3319,7 +3319,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3333,7 +3333,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3347,7 +3347,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-15T23:17:32Z"
   },
   {
@@ -3361,7 +3361,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3375,7 +3375,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": "2026-12-17T09:48:09Z"
   },
   {
@@ -3389,7 +3389,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   },
   {
@@ -3403,10 +3403,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:51:13Z",
+   "last_ok": "2026-12-20T01:46:38Z",
    "last_new": ""
   }
  ],
- "sources_ok": 43,
+ "sources_ok": 45,
  "sources_total": 46
 }
