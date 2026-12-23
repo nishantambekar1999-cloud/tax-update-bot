@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-23T00:58:12Z",
+ "generated_at": "2026-12-23T01:59:07Z",
  "schema": 2,
  "items": [
+  {
+   "id": "ca1012be38e00801",
+   "title": "Genuine Pre-Existing Contractual Disputes Bar Initiation of CIRP: Supreme Court Upholds NCLAT Order [Read Order] - Taxscan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGFtZUNDNVFxWk5fMGYwaElXay1aZmxTb0Y1eXBwSENQeDk0UnFzM1ZzZjVHQk5qd0lLUV9TVlVDX05DUWpfUHE1MkZNdVJCR3NuMmM2N1B6d0RFV2Z3dVQ4WkFuUnAtWUk4Mm0xcmhNY1hzVVNmWF8tQkxHaWNNTmNCSURpTjlPbGRReVJTYnN1Q1NraTVMNnlvSmY0eUs2VUF5d1hTRjY5a0NZXzgtOWlId2xpamlVNEpWMzFQSlBWZFZ6LVlxbDc0WWZaaUtTM2NPb19iaGhRX0hUYjMwaQ?oc=5",
+   "country": "IN",
+   "source": "SC and HC tax judgments (Taxscan)",
+   "source_id": "in-courts-taxscan",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23T01:59:07Z"
+  },
   {
    "id": "ff518eb3beb1da1a",
    "title": "Supreme Court Declines Interference in ₹23.81 Crore GST Dispute Involving Reverse Charge Liability on Cotton Purchases [Read Order] - Taxscan",
@@ -3207,7 +3221,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3221,7 +3235,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3235,7 +3249,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-23T00:58:12Z"
   },
   {
@@ -3249,7 +3263,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T22:39:52Z"
   },
   {
@@ -3263,7 +3277,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-23T00:58:12Z"
   },
   {
@@ -3277,8 +3291,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
-   "last_new": "2026-12-22T11:42:35Z"
+   "last_ok": "2026-12-23T01:59:07Z",
+   "last_new": "2026-12-23T01:59:07Z"
   },
   {
    "id": "sg-slw-all",
@@ -3291,7 +3305,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T08:55:30Z"
   },
   {
@@ -3305,8 +3319,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
-   "last_new": "2026-12-22T23:36:15Z"
+   "last_ok": "2026-12-23T01:59:07Z",
+   "last_new": "2026-12-23T01:59:07Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -3319,7 +3333,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-18T23:29:28Z"
   },
   {
@@ -3333,7 +3347,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T02:51:19Z"
   },
   {
@@ -3347,7 +3361,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T14:50:17Z"
   },
   {
@@ -3361,7 +3375,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -3375,7 +3389,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3389,7 +3403,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3403,7 +3417,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3417,7 +3431,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3431,7 +3445,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3445,7 +3459,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3459,7 +3473,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3473,7 +3487,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3487,7 +3501,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T03:50:10Z"
   },
   {
@@ -3501,7 +3515,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3515,7 +3529,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3529,7 +3543,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3540,10 +3554,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/financial-legislation/",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/financial-legislation/ (Caused by SSLError(SSLCertVerificationError(1, '[SS",
-   "last_ok": "2026-12-22T22:39:52Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-21T18:47:28Z"
   },
   {
@@ -3554,10 +3568,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
-   "last_ok": "2026-12-22T22:39:52Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3568,10 +3582,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3585,7 +3599,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-21T16:46:38Z"
   },
   {
@@ -3599,7 +3613,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T10:47:21Z"
   },
   {
@@ -3613,7 +3627,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3627,7 +3641,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-22T09:50:17Z"
   },
   {
@@ -3641,7 +3655,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3655,7 +3669,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3669,7 +3683,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3683,7 +3697,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3697,7 +3711,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3711,7 +3725,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3725,7 +3739,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3739,7 +3753,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3753,7 +3767,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3767,7 +3781,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3781,7 +3795,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-20T23:40:30Z"
   },
   {
@@ -3795,7 +3809,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3809,7 +3823,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": "2026-12-21T09:57:09Z"
   },
   {
@@ -3823,7 +3837,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   },
   {
@@ -3837,10 +3851,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-23T00:58:12Z",
+   "last_ok": "2026-12-23T01:59:07Z",
    "last_new": ""
   }
  ],
- "sources_ok": 43,
+ "sources_ok": 46,
  "sources_total": 46
 }
