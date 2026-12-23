@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:36:15Z",
+ "generated_at": "2026-12-23T00:58:12Z",
  "schema": 2,
  "items": [
   {
@@ -2523,6 +2523,20 @@
    "first_seen": "2026-12-12T18:39:41Z"
   },
   {
+   "id": "8f792459cac0b040",
+   "title": "Tax policy reforms in low‑ and middle‑ income jurisdictions - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbF9fSkFZMmJzRmwtMUFXNE9HN1FYMEJoT2ctempfX29WTXdNU0lNbWpJSEQ3ZVppdzdlVHJuSGI2X1pHSkhhR2JiaFAyRmZrS3V1dWNNUlZKVHI2dThhZ0JoV1pFbDVZUVpJTUxOTGtEU2NtM0xaMlFpNkt4VWt1VHo0OWZ2dnp3RzJKT1VzSG9pQW9pVmJMTEZubmd4WXlfSVNtMnBJQ3A2YUduc2c5Vw?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2025-12-12",
+   "first_seen": "2026-12-23T00:58:12Z"
+  },
+  {
    "id": "d2532fc77e22d998",
    "title": "Taking Stock of Progress on Transparency and Exchange of Information for Tax Purposes - OECD",
    "summary": "",
@@ -2535,6 +2549,20 @@
    "urgent": true,
    "date": "2025-07-13",
    "first_seen": "2026-12-16T07:57:07Z"
+  },
+  {
+   "id": "de3118171b5c392a",
+   "title": "Corporate income tax, investment, and the Net‑Zero Transition - OECD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTB1LTlSTkFEOVVqX2dTWWxZbXMyQkVjZlE3QzZfS1hGNWZpaTdYN0FLMTRacksxVDEzV01oZVYyZnlTekhTTEFkV0pzTnBBNDI4MXAwOTBndWRidnRGWlo5Vjg3ZmxKbWptQVJRUTIxT1VGOFBJejZ3cFdpOXpCeE9TWXJVeS1QWTBWVkRHSnp0LVowMXJTZlNscmlnVC11VDZnOWlVR0p6eG5qSm81ZDhTRQ?oc=5",
+   "country": "OECD",
+   "source": "OECD tax releases",
+   "source_id": "oecd-site",
+   "type": "oecd",
+   "tier": 1,
+   "urgent": true,
+   "date": "2025-03-18",
+   "first_seen": "2026-12-23T00:58:12Z"
   },
   {
    "id": "0c6af1b9f5982dae",
@@ -3179,7 +3207,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3193,7 +3221,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3207,8 +3235,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
-   "last_new": "2026-12-22T22:39:52Z"
+   "last_ok": "2026-12-23T00:58:12Z",
+   "last_new": "2026-12-23T00:58:12Z"
   },
   {
    "id": "big4-p2",
@@ -3218,10 +3246,10 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar+Two%22+OR+%22top-up+tax%22+OR+DMTT)+when:7d&hl=en-SG&gl=SG&ceid=SG:en",
    "via_google": true,
-   "status": "warning",
-   "fails": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:pwc.com+OR+site:kpmg.com+OR+site:ey.com+OR+site:deloitte.com)+(%22Pillar",
-   "last_ok": "2026-12-22T22:39:52Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T22:39:52Z"
   },
   {
@@ -3235,8 +3263,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
-   "last_new": "2026-12-22T10:47:21Z"
+   "last_ok": "2026-12-23T00:58:12Z",
+   "last_new": "2026-12-23T00:58:12Z"
   },
   {
    "id": "govhk-press",
@@ -3249,7 +3277,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T11:42:35Z"
   },
   {
@@ -3263,7 +3291,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T08:55:30Z"
   },
   {
@@ -3277,7 +3305,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T23:36:15Z"
   },
   {
@@ -3291,7 +3319,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-18T23:29:28Z"
   },
   {
@@ -3305,7 +3333,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T02:51:19Z"
   },
   {
@@ -3319,7 +3347,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T14:50:17Z"
   },
   {
@@ -3333,7 +3361,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -3347,7 +3375,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3361,7 +3389,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3375,7 +3403,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3389,7 +3417,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3403,7 +3431,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3417,7 +3445,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3431,7 +3459,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3445,7 +3473,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3459,7 +3487,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T03:50:10Z"
   },
   {
@@ -3473,7 +3501,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3487,7 +3515,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3501,7 +3529,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3513,7 +3541,7 @@
    "url": "https://mof.gov.ae/en/financial-legislation/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/financial-legislation/ (Caused by SSLError(SSLCertVerificationError(1, '[SS",
    "last_ok": "2026-12-22T22:39:52Z",
    "last_new": "2026-12-21T18:47:28Z"
@@ -3527,7 +3555,7 @@
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
    "last_ok": "2026-12-22T22:39:52Z",
    "last_new": ""
@@ -3540,9 +3568,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
    "last_ok": "2026-12-22T23:36:15Z",
    "last_new": ""
   },
@@ -3557,7 +3585,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-21T16:46:38Z"
   },
   {
@@ -3571,7 +3599,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T10:47:21Z"
   },
   {
@@ -3585,7 +3613,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3599,7 +3627,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-22T09:50:17Z"
   },
   {
@@ -3613,7 +3641,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3627,7 +3655,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3641,7 +3669,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3655,7 +3683,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3669,7 +3697,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3683,7 +3711,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3697,7 +3725,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3711,7 +3739,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3725,7 +3753,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3736,10 +3764,10 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
-   "last_ok": "2026-12-22T21:36:27Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3753,7 +3781,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-20T23:40:30Z"
   },
   {
@@ -3767,7 +3795,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3781,7 +3809,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": "2026-12-21T09:57:09Z"
   },
   {
@@ -3795,7 +3823,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   },
   {
@@ -3809,10 +3837,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-22T23:36:15Z",
+   "last_ok": "2026-12-23T00:58:12Z",
    "last_new": ""
   }
  ],
- "sources_ok": 42,
+ "sources_ok": 43,
  "sources_total": 46
 }
