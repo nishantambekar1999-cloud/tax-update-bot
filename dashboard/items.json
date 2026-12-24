@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-24T06:59:50Z",
+ "generated_at": "2026-12-24T08:06:18Z",
  "schema": 2,
  "items": [
+  {
+   "id": "0c367386a7d15319",
+   "title": "PUBLIC RULING NO. 7.2026 APPEAL AGAINST AN ASSESSMENT AND APPLICATION FOR RELIEF",
+   "summary": "INLAND REVENUE BOARD OF MALAYSIA APPEAL AGAINST AN ASSESSMENT AND APPLICATION FOR RELIEF PUBLIC RULING NO. 7/2026 Translation from the original Bahasa Malaysia text DATE OF PUBLICATION: 24 DECEMBER 2026 Public Ruling No.",
+   "link": "https://www.hasil.gov.my/wp-content/uploads/PUBLIC-RULING-NO.-7.2026_APPEAL-AGAINST-AN-ASSESSMENT-AND-APPLICATION-FOR-RELIEF.pdf",
+   "country": "MY",
+   "source": "LHDN Public Rulings",
+   "source_id": "my-rulings",
+   "type": "authority",
+   "tier": 1,
+   "urgent": true,
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24T08:06:18Z"
+  },
   {
    "id": "f42e4cc2db241964",
    "title": "'Coordinated Investigation' Alone Not Enough: Punjab & Haryana HC Quashes Transfer Of Truecaller's Income Tax Case To Delhi",
@@ -3375,7 +3389,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3389,7 +3403,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3403,8 +3417,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
-   "last_new": "2026-12-23T21:37:53Z"
+   "last_ok": "2026-12-24T08:06:18Z",
+   "last_new": "2026-12-24T08:06:18Z"
   },
   {
    "id": "big4-p2",
@@ -3417,8 +3431,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
-   "last_new": "2026-12-24T06:59:50Z"
+   "last_ok": "2026-12-24T08:06:18Z",
+   "last_new": "2026-12-24T08:06:18Z"
   },
   {
    "id": "vatcalc",
@@ -3431,7 +3445,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-24T00:57:24Z"
   },
   {
@@ -3445,8 +3459,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
-   "last_new": "2026-12-24T06:59:50Z"
+   "last_ok": "2026-12-24T08:06:18Z",
+   "last_new": "2026-12-24T08:06:18Z"
   },
   {
    "id": "sg-slw-all",
@@ -3459,7 +3473,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-24T06:59:50Z"
   },
   {
@@ -3470,9 +3484,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:taxscan.in+(%22Supreme+Court%22+OR+%22High+Court%22)+when:3d&hl=en-IN&gl=",
    "last_ok": "2026-12-24T06:59:50Z",
    "last_new": "2026-12-23T16:48:57Z"
   },
@@ -3487,7 +3501,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-18T23:29:28Z"
   },
   {
@@ -3501,7 +3515,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-22T02:51:19Z"
   },
   {
@@ -3515,7 +3529,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-23T19:46:10Z"
   },
   {
@@ -3529,7 +3543,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -3540,11 +3554,11 @@
    "kind": "page",
    "url": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/ketetapan-umum/ (Caused by NameResolutionError(\"HTTPSConn",
-   "last_ok": "2026-12-24T05:50:28Z",
-   "last_new": ""
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-24T08:06:18Z",
+   "last_new": "2026-12-24T08:06:18Z"
   },
   {
    "id": "my-guidelines",
@@ -3557,7 +3571,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3571,7 +3585,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-23T09:50:44Z"
   },
   {
@@ -3585,7 +3599,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3599,7 +3613,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -3613,7 +3627,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3627,7 +3641,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3641,7 +3655,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3655,7 +3669,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-22T03:50:10Z"
   },
   {
@@ -3669,7 +3683,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3683,7 +3697,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3697,7 +3711,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3709,7 +3723,7 @@
    "url": "https://mof.gov.ae/en/financial-legislation/",
    "via_google": false,
    "status": "warning",
-   "fails": 1,
+   "fails": 2,
    "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/financial-legislation/ (Caused by SSLError(SSLCertVerificationError(1, '[SS",
    "last_ok": "2026-12-24T05:50:28Z",
    "last_new": "2026-12-23T10:48:51Z"
@@ -3722,9 +3736,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
    "last_ok": "2026-12-24T06:59:50Z",
    "last_new": ""
   },
@@ -3736,9 +3750,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
    "last_ok": "2026-12-24T06:59:50Z",
    "last_new": ""
   },
@@ -3750,9 +3764,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/media-center/news/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C",
    "last_ok": "2026-12-24T06:59:50Z",
    "last_new": "2026-12-23T17:45:20Z"
   },
@@ -3767,7 +3781,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-23T12:54:43Z"
   },
   {
@@ -3781,7 +3795,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-16T08:55:52Z"
   },
   {
@@ -3795,7 +3809,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-24T05:50:28Z"
   },
   {
@@ -3809,7 +3823,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-23T12:54:43Z"
   },
   {
@@ -3823,7 +3837,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3837,7 +3851,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3851,7 +3865,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3865,7 +3879,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3879,7 +3893,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3893,7 +3907,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3907,7 +3921,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3921,7 +3935,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3932,10 +3946,10 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
-   "last_ok": "2026-12-24T04:52:57Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -3949,7 +3963,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-20T23:40:30Z"
   },
   {
@@ -3963,7 +3977,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -3977,7 +3991,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": "2026-12-21T09:57:09Z"
   },
   {
@@ -3991,7 +4005,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   },
   {
@@ -4005,10 +4019,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-24T06:59:50Z",
+   "last_ok": "2026-12-24T08:06:18Z",
    "last_new": ""
   }
  ],
- "sources_ok": 43,
+ "sources_ok": 41,
  "sources_total": 46
 }
