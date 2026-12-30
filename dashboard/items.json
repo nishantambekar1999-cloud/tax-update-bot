@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-30T08:55:42Z",
+ "generated_at": "2026-12-30T09:49:41Z",
  "schema": 2,
  "items": [
+  {
+   "id": "5be2ac898e041a5c",
+   "title": "GARIS PANDUAN OPERASI BIL. 4 TAHUN 2026 PENGEMUKAAN ANGGARAN CUKAI KENA DIBAYAR",
+   "summary": "GPHDN 4/2026 GARIS PANDUAN OPERASI BIL. 4 TAHUN 2026 LEMBAGA HASIL DALAM NEGERI MALAYSIA ____________________________________________________________ PENGEMUKAAN ANGGARAN CUKAI YANG KENA DIBAYAR DI BAWAH SEKSYEN 107C AKTA CUKAI PENDAPATAN 1967 (ACP) KANDUNGAN 1.",
+   "link": "https://www.hasil.gov.my/wp-content/uploads/GARIS-PANDUAN-OPERASI-BIL.-4-TAHUN-2026-PENGEMUKAAN-ANGGARAN-CUKAI-KENA-DIBAYAR.pdf",
+   "country": "MY",
+   "source": "LHDN Guidelines",
+   "source_id": "my-guidelines",
+   "type": "authority",
+   "tier": 1,
+   "urgent": true,
+   "date": "",
+   "first_seen": "2026-12-30T09:49:41Z"
+  },
+  {
+   "id": "e980ea5b82066cdb",
+   "title": "30 December 2026 30 December 2026 Avoidance of Double Taxation Agreement Between Singapore and Tanzania Enters Into Force Double Taxation Agreements",
+   "summary": "The Agreement between the Government of the Republic of Singapore and the Government of the United Republic of Tanzania for the Elimination of Double Taxation with respect to Taxes on Income and the Prevention of Tax Avoidance and Evasion (“DTA”), which was signed on 9 June 2026, entered into force on 29 December 2026.",
+   "link": "https://www.mof.gov.sg/news-resources/newsroom/avoidance-of-double-taxation-agreement-between-singapore-and-tanzania-enters-into-force/",
+   "country": "SG",
+   "source": "MOF Singapore newsroom",
+   "source_id": "sg-mof-news",
+   "type": "government",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30T09:49:41Z"
+  },
+  {
+   "id": "23092ba5988ed9dd",
+   "title": "Boulevard 3 & 4 Co-operative Housing Society Limited v. Commissioner (GSTAT, Mumbai) [www.itatonline.org]. - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ2dmZGRoMTFnTGU2UnBoY3J5LVBpNVptLXVCTndyem12MmhmR3BTYzE2VkpGNkEweDRxbThQYmUwS09OTmZMaEpPNmh0bWltekRwUmR6cGZHZ19Vb0YxSUVYT09JMFBUWmZ2dXZKUU9iZnVJemlUcm84azZOUF93cG5rRzFHTll5Q0JoZkFTNXMwTnJKQkU0TlZqRm1SNndRUlpnY3RWMndmNWJfbkhZNXYwSkpJOThsazhpLXVUYms5QmxIVzZz?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30T09:49:41Z"
+  },
+  {
+   "id": "6587cc6941bfaeea",
+   "title": "Ajay Jayasinh Mariwala v. DCIT – Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10NEhiYmp1SG5jUlU4MEwtZ29YOHVMVXg5ME9hZDM1em9vdnBfcE1yZmx3M3RaUmo1M0ZNSFlRQ2RQTUZQQU1wZE9ibm1JUHBhWUlpZXltSmlpTGVaMjE1cFZ2VGxhWHNzaFlFbjhaUDlPU3VzVC1oVw?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30T09:49:41Z"
+  },
+  {
+   "id": "7e7e8c847f4ce19f",
+   "title": "Digest of case laws - itatonline.org",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EMXRHQVZJQURJeE9zRFJzcE01aFo3LVBzSUdkUGM4Y0RJb2tsQjlvOXZGaFNQSXQ5MGNZWVdOdmlOeUJ1RU5UemlpWGVYLW5nMEE?oc=5",
+   "country": "IN",
+   "source": "SC, HC and ITAT judgments (ITATonline)",
+   "source_id": "in-courts-itatonline",
+   "type": "court",
+   "tier": 1,
+   "urgent": false,
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30T09:49:41Z"
+  },
   {
    "id": "956ff06de1fa930e",
    "title": "LAMPIRAN 1 e CP204",
@@ -3991,7 +4061,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4005,7 +4075,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4019,7 +4089,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-30T08:55:42Z"
   },
   {
@@ -4033,7 +4103,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-30T04:55:03Z"
   },
   {
@@ -4047,7 +4117,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-30T08:06:34Z"
   },
   {
@@ -4061,8 +4131,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
-   "last_new": "2026-12-30T08:55:42Z"
+   "last_ok": "2026-12-30T09:49:41Z",
+   "last_new": "2026-12-30T09:49:41Z"
   },
   {
    "id": "sg-slw-all",
@@ -4075,7 +4145,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-30T07:01:35Z"
   },
   {
@@ -4089,7 +4159,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-30T03:52:21Z"
   },
   {
@@ -4103,8 +4173,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
-   "last_new": "2026-12-29T18:50:51Z"
+   "last_ok": "2026-12-30T09:49:41Z",
+   "last_new": "2026-12-30T09:49:41Z"
   },
   {
    "id": "bh-nbr-site",
@@ -4114,9 +4184,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en-US&gl=US&ceid=US:en",
    "last_ok": "2026-12-30T08:55:42Z",
    "last_new": "2026-12-22T02:51:19Z"
   },
@@ -4131,7 +4201,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-28T02:05:31Z"
   },
   {
@@ -4145,7 +4215,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -4159,7 +4229,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-28T02:53:03Z"
   },
   {
@@ -4173,8 +4243,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
-   "last_new": "2026-12-30T08:55:42Z"
+   "last_ok": "2026-12-30T09:49:41Z",
+   "last_new": "2026-12-30T09:49:41Z"
   },
   {
    "id": "my-taxcase",
@@ -4187,7 +4257,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-23T09:50:44Z"
   },
   {
@@ -4201,7 +4271,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4215,7 +4285,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-21T07:20:09Z"
   },
   {
@@ -4229,7 +4299,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4243,7 +4313,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4257,7 +4327,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4271,8 +4341,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
-   "last_new": "2026-12-30T05:52:32Z"
+   "last_ok": "2026-12-30T09:49:41Z",
+   "last_new": "2026-12-30T09:49:41Z"
   },
   {
    "id": "hk-dipn",
@@ -4285,7 +4355,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4299,7 +4369,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4313,7 +4383,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4327,7 +4397,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-25T16:42:47Z"
   },
   {
@@ -4341,7 +4411,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4355,7 +4425,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4369,7 +4439,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-25T11:39:56Z"
   },
   {
@@ -4381,7 +4451,7 @@
    "url": "https://tax.gov.ae/en/legislation.aspx",
    "via_google": false,
    "status": "failing",
-   "fails": 105,
+   "fails": 106,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='tax.gov.ae', port=443): Max retries exceeded with url: /en/legislation.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='tax.",
    "last_ok": "2026-12-25T18:45:46Z",
    "last_new": "2026-12-23T12:54:43Z"
@@ -4397,7 +4467,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-29T11:45:04Z"
   },
   {
@@ -4411,7 +4481,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-24T05:50:28Z"
   },
   {
@@ -4425,7 +4495,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-23T12:54:43Z"
   },
   {
@@ -4439,7 +4509,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4453,7 +4523,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4467,7 +4537,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4478,8 +4548,8 @@
    "kind": "page",
    "url": "https://www.pajak.go.id/en/regulations",
    "via_google": false,
-   "status": "warning",
-   "fails": 2,
+   "status": "failing",
+   "fails": 3,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pajak.go.id', port=443): Max retries exceeded with url: /en/regulations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.",
    "last_ok": "2026-12-30T07:01:35Z",
    "last_new": ""
@@ -4495,7 +4565,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-24T08:57:14Z"
   },
   {
@@ -4509,7 +4579,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4523,7 +4593,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-29T08:54:43Z"
   },
   {
@@ -4537,7 +4607,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4551,7 +4621,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4565,7 +4635,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-20T23:40:30Z"
   },
   {
@@ -4579,7 +4649,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -4593,7 +4663,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": "2026-12-29T11:45:04Z"
   },
   {
@@ -4607,7 +4677,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   },
   {
@@ -4621,10 +4691,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2026-12-30T08:55:42Z",
+   "last_ok": "2026-12-30T09:49:41Z",
    "last_new": ""
   }
  ],
- "sources_ok": 44,
+ "sources_ok": 43,
  "sources_total": 46
 }
