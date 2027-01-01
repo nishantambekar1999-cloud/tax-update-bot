@@ -1,7 +1,21 @@
 {
- "generated_at": "2027-01-01T10:46:36Z",
+ "generated_at": "2027-01-01T11:41:41Z",
  "schema": 2,
  "items": [
+  {
+   "id": "4534dc404a23c27a",
+   "title": "Saudi Arabia extends VAT penalty amnesty to 30 June 2027",
+   "summary": "",
+   "link": "https://www.vatcalc.com/saudi-arabia/saudi-arabia-extends-vat-penalty-amnesty-to-30-june-2027/",
+   "country": "GLOBAL",
+   "source": "VATCalc (indirect tax)",
+   "source_id": "vatcalc",
+   "type": "advisory",
+   "tier": 2,
+   "urgent": false,
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01T11:41:41Z"
+  },
   {
    "id": "77e8d01bf1fdbd9b",
    "title": "Taxpayer Registration (Excise Tax) - جهاز الضرائب",
@@ -4677,7 +4691,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-31T14:51:51Z"
   },
   {
@@ -4691,7 +4705,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4705,7 +4719,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2027-01-01T02:52:53Z"
   },
   {
@@ -4719,7 +4733,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2027-01-01T10:46:36Z"
   },
   {
@@ -4733,8 +4747,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
-   "last_new": "2027-01-01T10:46:36Z"
+   "last_ok": "2027-01-01T11:41:41Z",
+   "last_new": "2027-01-01T11:41:41Z"
   },
   {
    "id": "govhk-press",
@@ -4747,7 +4761,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2027-01-01T07:08:27Z"
   },
   {
@@ -4761,7 +4775,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-31T04:55:07Z"
   },
   {
@@ -4775,8 +4789,8 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
-   "last_new": "2027-01-01T04:58:38Z"
+   "last_ok": "2027-01-01T11:41:41Z",
+   "last_new": "2027-01-01T11:41:41Z"
   },
   {
    "id": "in-courts-itatonline",
@@ -4789,7 +4803,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2027-01-01T08:51:14Z"
   },
   {
@@ -4800,9 +4814,9 @@
    "kind": "rss",
    "url": "https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en&gl=AE&ceid=AE:en",
    "via_google": true,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:nbr.gov.bh+when:14d&hl=en-US&gl=US&ceid=US:en",
    "last_ok": "2027-01-01T10:46:36Z",
    "last_new": "2026-12-22T02:51:19Z"
   },
@@ -4817,7 +4831,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2027-01-01T10:46:36Z"
   },
   {
@@ -4831,7 +4845,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-19T02:43:14Z"
   },
   {
@@ -4843,7 +4857,7 @@
    "url": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
    "via_google": false,
    "status": "failing",
-   "fails": 14,
+   "fails": 15,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/ketetapan-umum/ (Caused by ConnectTimeoutError(<HTTPSConn",
    "last_ok": "2026-12-31T19:43:44Z",
    "last_new": "2026-12-28T02:53:03Z"
@@ -4857,7 +4871,7 @@
    "url": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
    "via_google": false,
    "status": "failing",
-   "fails": 14,
+   "fails": 15,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/garis-panduan/ (Caused by ConnectTimeoutError(<HTTPSConne",
    "last_ok": "2026-12-31T19:43:44Z",
    "last_new": "2026-12-30T09:49:41Z"
@@ -4871,7 +4885,7 @@
    "url": "https://www.hasil.gov.my/en/perundangan/kes-cukai/",
    "via_google": false,
    "status": "failing",
-   "fails": 14,
+   "fails": 15,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/kes-cukai/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
    "last_ok": "2026-12-31T19:43:44Z",
    "last_new": "2026-12-23T09:50:44Z"
@@ -4885,7 +4899,7 @@
    "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
    "via_google": false,
    "status": "failing",
-   "fails": 14,
+   "fails": 15,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/perundangan/cukai-pegangan/ (Caused by ConnectTimeoutError(<HTTPSConn",
    "last_ok": "2026-12-31T19:43:44Z",
    "last_new": ""
@@ -4899,7 +4913,7 @@
    "url": "https://www.hasil.gov.my/en/antarabangsa/",
    "via_google": false,
    "status": "failing",
-   "fails": 14,
+   "fails": 15,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hasil.gov.my', port=443): Max retries exceeded with url: /en/antarabangsa/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
    "last_ok": "2026-12-31T19:43:44Z",
    "last_new": "2026-12-21T07:20:09Z"
@@ -4915,7 +4929,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4929,7 +4943,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4943,7 +4957,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4957,7 +4971,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-30T09:49:41Z"
   },
   {
@@ -4971,7 +4985,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4985,7 +4999,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -4999,7 +5013,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5010,10 +5024,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/financial-legislation/",
    "via_google": false,
-   "status": "warning",
-   "fails": 1,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/financial-legislation/ (Caused by SSLError(SSLCertVerificationError(1, '[SS",
-   "last_ok": "2027-01-01T09:49:14Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-25T16:42:47Z"
   },
   {
@@ -5024,9 +5038,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/corporate-tax-in-the-uae/ (Caused by SSLError(SSLCertVer",
    "last_ok": "2027-01-01T10:46:36Z",
    "last_new": ""
   },
@@ -5038,10 +5052,10 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/public-finance/tax/top-up-tax/",
    "via_google": false,
-   "status": "failing",
-   "fails": 6,
-   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/public-finance/tax/top-up-tax/ (Caused by SSLError(SSLCertVerificationError",
-   "last_ok": "2027-01-01T03:54:56Z",
+   "status": "ok",
+   "fails": 0,
+   "error": "",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5052,9 +5066,9 @@
    "kind": "page",
    "url": "https://mof.gov.ae/en/media-center/news/",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "SSLError: HTTPSConnectionPool(host='mof.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C",
    "last_ok": "2027-01-01T10:46:36Z",
    "last_new": "2026-12-25T11:39:56Z"
   },
@@ -5067,7 +5081,7 @@
    "url": "https://tax.gov.ae/en/legislation.aspx",
    "via_google": false,
    "status": "failing",
-   "fails": 153,
+   "fails": 154,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='tax.gov.ae', port=443): Max retries exceeded with url: /en/legislation.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='tax.",
    "last_ok": "2026-12-25T18:45:46Z",
    "last_new": "2026-12-23T12:54:43Z"
@@ -5083,7 +5097,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-31T08:12:40Z"
   },
   {
@@ -5097,7 +5111,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-24T05:50:28Z"
   },
   {
@@ -5111,7 +5125,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-30T14:51:56Z"
   },
   {
@@ -5125,7 +5139,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5139,7 +5153,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5153,7 +5167,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5165,7 +5179,7 @@
    "url": "https://www.pajak.go.id/en/regulations",
    "via_google": false,
    "status": "failing",
-   "fails": 50,
+   "fails": 51,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pajak.go.id', port=443): Max retries exceeded with url: /en/regulations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.",
    "last_ok": "2026-12-30T07:01:35Z",
    "last_new": ""
@@ -5181,7 +5195,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-24T08:57:14Z"
   },
   {
@@ -5195,7 +5209,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5209,7 +5223,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-29T08:54:43Z"
   },
   {
@@ -5223,7 +5237,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5234,9 +5248,9 @@
    "kind": "page",
    "url": "https://english.moef.go.kr/pc/selectTbPressCenterList.do?boardCd=N0001",
    "via_google": false,
-   "status": "ok",
-   "fails": 0,
-   "error": "",
+   "status": "warning",
+   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='english.moef.go.kr', port=443): Max retries exceeded with url: /pc/selectTbPressCenterList.do?boardCd=N0001 (Caused by ConnectTimeoutE",
    "last_ok": "2027-01-01T10:46:36Z",
    "last_new": ""
   },
@@ -5251,7 +5265,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-20T23:40:30Z"
   },
   {
@@ -5265,7 +5279,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-17T22:36:15Z"
   },
   {
@@ -5279,7 +5293,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": "2026-12-29T11:45:04Z"
   },
   {
@@ -5293,7 +5307,7 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   },
   {
@@ -5307,10 +5321,10 @@
    "status": "ok",
    "fails": 0,
    "error": "",
-   "last_ok": "2027-01-01T10:46:36Z",
+   "last_ok": "2027-01-01T11:41:41Z",
    "last_new": ""
   }
  ],
- "sources_ok": 37,
+ "sources_ok": 35,
  "sources_total": 46
 }
